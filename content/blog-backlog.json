@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "posts": [
     {
       "keyword": "공유지분 매도",
@@ -1206,6 +1206,179 @@
       "priority": 7,
       "slug": "blog/gwangju-co-owner-issue-review",
       "status": "queued"
+    },
+    {
+      "keyword": "울산 공유지분 매도",
+      "title": "울산 공유지분 매도 상담 준비자료",
+      "category": "지역별 지분매입",
+      "priority": 6,
+      "slug": "blog/ulsan-share-sale-consultation",
+      "status": "queued"
+    },
+    {
+      "keyword": "울산 상속지분 매도",
+      "title": "울산 상속지분 매도 전 확인자료",
+      "category": "상속지분",
+      "priority": 6,
+      "slug": "blog/ulsan-inherited-share-review",
+      "status": "queued"
+    },
+    {
+      "keyword": "울산 지분경매 사건번호",
+      "title": "울산 지분경매 사건번호 상담 항목",
+      "category": "지분경매 검토",
+      "priority": 6,
+      "slug": "blog/ulsan-auction-case-review",
+      "status": "queued"
+    },
+    {
+      "keyword": "울산 토지 공유지분 매도",
+      "title": "울산 토지 공유지분 매도 검토 항목",
+      "category": "토지지분",
+      "priority": 7,
+      "slug": "blog/ulsan-land-share-review",
+      "status": "queued"
+    },
+    {
+      "keyword": "울산 아파트 공유지분 매도",
+      "title": "울산 아파트 공유지분 매도 상담 기준",
+      "category": "주거 지분",
+      "priority": 7,
+      "slug": "blog/ulsan-apartment-share-review",
+      "status": "queued"
+    },
+    {
+      "keyword": "울산 공유자 갈등 지분",
+      "title": "울산 공유자 갈등이 있는 지분 상담 항목",
+      "category": "공유자 문제",
+      "priority": 7,
+      "slug": "blog/ulsan-co-owner-issue-review",
+      "status": "queued"
+    },
+    {
+      "keyword": "수원 공유지분 매도",
+      "title": "수원 공유지분 매도 상담 준비자료",
+      "category": "지역별 지분매입",
+      "priority": 6,
+      "slug": "blog/suwon-share-sale-consultation",
+      "status": "queued"
+    },
+    {
+      "keyword": "수원 상속지분 매도",
+      "title": "수원 상속지분 매도 전 확인자료",
+      "category": "상속지분",
+      "priority": 6,
+      "slug": "blog/suwon-inherited-share-review",
+      "status": "queued"
+    },
+    {
+      "keyword": "수원 지분경매 사건번호",
+      "title": "수원 지분경매 사건번호 상담 항목",
+      "category": "지분경매 검토",
+      "priority": 6,
+      "slug": "blog/suwon-auction-case-review",
+      "status": "queued"
+    },
+    {
+      "keyword": "수원 토지 공유지분 매도",
+      "title": "수원 토지 공유지분 매도 검토 항목",
+      "category": "토지지분",
+      "priority": 7,
+      "slug": "blog/suwon-land-share-review",
+      "status": "queued"
+    },
+    {
+      "keyword": "수원 아파트 공유지분 매도",
+      "title": "수원 아파트 공유지분 매도 상담 기준",
+      "category": "주거 지분",
+      "priority": 7,
+      "slug": "blog/suwon-apartment-share-review",
+      "status": "queued"
+    },
+    {
+      "keyword": "수원 공유자 갈등 지분",
+      "title": "수원 공유자 갈등이 있는 지분 상담 항목",
+      "category": "공유자 문제",
+      "priority": 7,
+      "slug": "blog/suwon-co-owner-issue-review",
+      "status": "queued"
+    },
+    {
+      "keyword": "용인 공유지분 매도",
+      "title": "용인 공유지분 매도 상담 준비자료",
+      "category": "지역별 지분매입",
+      "priority": 6,
+      "slug": "blog/yongin-share-sale-consultation",
+      "status": "queued"
+    },
+    {
+      "keyword": "용인 상속지분 매도",
+      "title": "용인 상속지분 매도 전 확인자료",
+      "category": "상속지분",
+      "priority": 6,
+      "slug": "blog/yongin-inherited-share-review",
+      "status": "queued"
+    },
+    {
+      "keyword": "용인 지분경매 사건번호",
+      "title": "용인 지분경매 사건번호 상담 항목",
+      "category": "지분경매 검토",
+      "priority": 6,
+      "slug": "blog/yongin-auction-case-review",
+      "status": "queued"
+    },
+    {
+      "keyword": "용인 토지 공유지분 매도",
+      "title": "용인 토지 공유지분 매도 검토 항목",
+      "category": "토지지분",
+      "priority": 7,
+      "slug": "blog/yongin-land-share-review",
+      "status": "queued"
+    },
+    {
+      "keyword": "용인 아파트 공유지분 매도",
+      "title": "용인 아파트 공유지분 매도 상담 기준",
+      "category": "주거 지분",
+      "priority": 7,
+      "slug": "blog/yongin-apartment-share-review",
+      "status": "queued"
+    },
+    {
+      "keyword": "용인 공유자 갈등 지분",
+      "title": "용인 공유자 갈등이 있는 지분 상담 항목",
+      "category": "공유자 문제",
+      "priority": 7,
+      "slug": "blog/yongin-co-owner-issue-review",
+      "status": "queued"
+    },
+    {
+      "keyword": "성남 공유지분 매도",
+      "title": "성남 공유지분 매도 상담 준비자료",
+      "category": "지역별 지분매입",
+      "priority": 6,
+      "slug": "blog/seongnam-share-sale-consultation",
+      "status": "queued"
+    },
+    {
+      "keyword": "성남 상속지분 매도",
+      "title": "성남 상속지분 매도 전 확인자료",
+      "category": "상속지분",
+      "priority": 6,
+      "slug": "blog/seongnam-inherited-share-review",
+      "status": "queued"
+    },
+    {
+      "keyword": "성남 지분경매 사건번호",
+      "title": "성남 지분경매 사건번호 상담 항목",
+      "category": "지분경매 검토",
+      "priority": 6,
+      "slug": "blog/seongnam-auction-case-review",
+      "status": "published",
+      "lastPublished": "2026-11-29",
+      "publishedAt": "2026-11-29T14:01:49.630Z",
+      "url": "https://jiggyj744-ctrl.github.io/blog/seongnam-auction-case-review/",
+      "description": "성남 지분경매 사건번호 상황에서 공유지분 매입 가능성을 확인할 때 필요한 등기, 공유자, 점유, 사건번호 기준을 정리했습니다.",
+      "thumbnail": "/assets/blog/thumb-share-auction.webp"
     }
   ]
 }
