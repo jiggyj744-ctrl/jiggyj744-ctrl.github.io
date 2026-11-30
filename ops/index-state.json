@@ -1,6 +1,14 @@
 {
   "runs": [
     {
+      "date": "2026-11-30T20:15:11.738Z",
+      "model": "template-cost-safe",
+      "count": 1,
+      "pages": [
+        "blog/seongnam-inherited-share-review"
+      ]
+    },
+    {
       "date": "2026-11-29T14:01:49.640Z",
       "model": "template-cost-safe",
       "count": 1,
@@ -470,14 +478,6 @@
       "count": 1,
       "pages": [
         "blog/commercial-building-share-sale-review"
-      ]
-    },
-    {
-      "date": "2026-07-24T01:13:51.311Z",
-      "model": "template-cost-safe",
-      "count": 1,
-      "pages": [
-        "blog/busan-share-purchase-documents"
       ]
     }
   ]
