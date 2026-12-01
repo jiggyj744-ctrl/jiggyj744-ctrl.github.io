@@ -1,11 +1,11 @@
-# 지분매입 자동발행 운영 리포트 - 2026-11-30
+# 지분매입 자동발행 운영 리포트 - 2026-12-01
 
 ## 요약
-- 발행된 블로그 글: 82
-- 대기 중인 블로그 글: 39
-- 오늘 KST 발행 여부: N
-- 오늘 발행 횟수: 0
-- 최신 발행 URL: https://jiggyj744-ctrl.github.io/blog/seongnam-auction-case-review/
+- 발행된 블로그 글: 83
+- 대기 중인 블로그 글: 38
+- 오늘 KST 발행 여부: Y
+- 오늘 발행 횟수: 1
+- 최신 발행 URL: https://jiggyj744-ctrl.github.io/blog/seongnam-inherited-share-review/
 - 색인 관리 URL: 20
 - 색인 critical/warning: 0 / 0
 - 블로그 내부링크 실패: 0
@@ -20,7 +20,6 @@
 ## 향후 14일 발행 슬롯
 | KST 날짜 | 선택 슬롯 | 1차 발행 창 | 보조 발행 창 |
 | --- | --- | --- | --- |
-| 2026-11-30 | 2 | 13:11~+30분 | 13:23~+45분 |
 | 2026-12-01 | 3 | 15:37~+30분 | 15:49~+45분 |
 | 2026-12-02 | 2 | 13:11~+30분 | 13:23~+45분 |
 | 2026-12-03 | 1 | 10:43~+30분 | 10:57~+45분 |
@@ -34,22 +33,24 @@
 | 2026-12-11 | 4 | 18:09~+30분 | 18:21~+45분 |
 | 2026-12-12 | 5 | 21:51~+30분 | 22:07~+45분 |
 | 2026-12-13 | 0 | 08:17~+30분 | 08:27~+45분 |
+| 2026-12-14 | 1 | 10:43~+30분 | 10:57~+45분 |
 
 ## 최근 GitHub Actions 상태
 | Workflow | Event | Status | Conclusion | Created |
 | --- | --- | --- | --- | --- |
-| Daily Share Site Operations Report | schedule | in_progress | - | 2026-11-29T21:37:52Z |
-| Hosted Template Blog Fallback | schedule | completed | success | 2026-11-29T21:12:31Z |
-| Continuous Share Blog Publishing | schedule | pending | - | 2026-11-29T20:57:02Z |
-| Hosted Template Blog Fallback | schedule | completed | success | 2026-11-29T17:55:15Z |
-| Continuous Share Blog Publishing | schedule | completed | cancelled | 2026-11-29T17:40:16Z |
-| Hosted Template Blog Fallback | schedule | completed | success | 2026-11-29T15:52:41Z |
-| Continuous Share Blog Publishing | schedule | completed | cancelled | 2026-11-29T15:49:44Z |
-| pages build and deployment | dynamic | completed | success | 2026-11-29T14:01:52Z |
+| Daily Share Site Operations Report | schedule | in_progress | - | 2026-12-01T04:33:18Z |
+| Hosted Template Blog Fallback | schedule | completed | success | 2026-12-01T03:40:48Z |
+| Continuous Share Blog Publishing | schedule | pending | - | 2026-12-01T03:14:03Z |
+| Hosted Template Blog Fallback | schedule | completed | success | 2026-11-30T22:39:55Z |
+| Continuous Share Blog Publishing | schedule | completed | cancelled | 2026-11-30T22:21:03Z |
+| pages build and deployment | dynamic | completed | success | 2026-11-30T20:15:14Z |
+| Hosted Template Blog Fallback | schedule | completed | success | 2026-11-30T19:45:07Z |
+| Continuous Share Blog Publishing | schedule | queued | - | 2026-11-30T19:40:42Z |
 
 ## 발행 완료 글
 | 발행시각 | 글 |
 | --- | --- |
+| 2026-11-30T20:15:11.732Z | [성남 상속지분 매도 전 확인자료](https://jiggyj744-ctrl.github.io/blog/seongnam-inherited-share-review/) |
 | 2026-11-29T14:01:49.630Z | [성남 지분경매 사건번호 상담 항목](https://jiggyj744-ctrl.github.io/blog/seongnam-auction-case-review/) |
 | 2026-11-28T10:01:53.714Z | [부산 공유자 갈등이 있는 지분 상담 항목](https://jiggyj744-ctrl.github.io/blog/busan-co-owner-issue-review/) |
 | 2026-11-27T05:19:17.707Z | [부산 아파트 공유지분 매도 상담 기준](https://jiggyj744-ctrl.github.io/blog/busan-apartment-share-review/) |
@@ -136,7 +137,6 @@
 ## 다음 발행 대기 글
 | 우선순위 | 카테고리 | 키워드 | Slug |
 | --- | --- | --- | --- |
-| 6 | 상속지분 | 성남 상속지분 매도 | blog/seongnam-inherited-share-review |
 | 6 | 지역별 지분매입 | 성남 공유지분 매도 | blog/seongnam-share-sale-consultation |
 | 6 | 지분경매 검토 | 수원 지분경매 사건번호 | blog/suwon-auction-case-review |
 | 6 | 상속지분 | 수원 상속지분 매도 | blog/suwon-inherited-share-review |
@@ -148,6 +148,7 @@
 | 6 | 상속지분 | 용인 상속지분 매도 | blog/yongin-inherited-share-review |
 | 6 | 지역별 지분매입 | 용인 공유지분 매도 | blog/yongin-share-sale-consultation |
 | 7 | 토지지분 | 부산 토지 공유지분 매도 | blog/busan-land-share-review |
+| 7 | 주거 지분 | 대구 아파트 공유지분 매도 | blog/daegu-apartment-share-review |
 
 ## 운영 판정
 기술 검증은 색인 readiness, 내부링크 검사, 라이브 검증을 통과해야 한다. 실제 색인 반영 여부는 Google Search Console과 Naver Search Advisor의 로그인 콘솔 결과로만 확정한다.
