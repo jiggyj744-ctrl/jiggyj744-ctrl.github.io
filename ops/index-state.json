@@ -1,6 +1,14 @@
 {
   "runs": [
     {
+      "date": "2026-12-04T06:02:12.185Z",
+      "model": "template-cost-safe",
+      "count": 1,
+      "pages": [
+        "blog/suwon-inherited-share-review"
+      ]
+    },
+    {
       "date": "2026-12-02T23:36:11.812Z",
       "model": "template-cost-safe",
       "count": 1,
@@ -470,14 +478,6 @@
       "count": 1,
       "pages": [
         "blog/forest-land-share-sale-review"
-      ]
-    },
-    {
-      "date": "2026-09-27T13:09:54.393Z",
-      "model": "template-cost-safe",
-      "count": 1,
-      "pages": [
-        "blog/farmland-share-sale-review"
       ]
     }
   ]
