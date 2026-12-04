@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-03T16:24:00.897Z",
-  "kstDate": "2026-12-04",
+  "generatedAt": "2026-12-04T21:54:11.777Z",
+  "kstDate": "2026-12-05",
   "site": "https://jiggyj744-ctrl.github.io",
   "summary": {
-    "publishedBlogPosts": 85,
-    "queuedBlogPosts": 36,
+    "publishedBlogPosts": 86,
+    "queuedBlogPosts": 35,
     "publishedToday": false,
     "todayPublishCount": 0,
-    "latestPublishedUrl": "https://jiggyj744-ctrl.github.io/blog/suwon-auction-case-review/",
+    "latestPublishedUrl": "https://jiggyj744-ctrl.github.io/blog/suwon-inherited-share-review/",
     "consoleUrls": 20,
     "diagnosticsCritical": 0,
     "diagnosticsWarning": 0,
@@ -21,16 +21,6 @@
     "duplicateGuard": "ops/index-state.json의 KST 날짜별 blog/* 발행 여부 확인"
   },
   "schedulePreview": [
-    {
-      "kstDate": "2026-12-04",
-      "selectedSlot": 2,
-      "primaryKst": "13:11",
-      "primaryWindowKst": "13:11~+30분",
-      "fallbackKst": "13:23",
-      "fallbackWindowKst": "13:23~+45분",
-      "primaryCron": "11 4 * * *",
-      "fallbackCron": "23 4 * * *"
-    },
     {
       "kstDate": "2026-12-05",
       "selectedSlot": 1,
@@ -160,6 +150,16 @@
       "fallbackWindowKst": "18:21~+45분",
       "primaryCron": "9 9 * * *",
       "fallbackCron": "21 9 * * *"
+    },
+    {
+      "kstDate": "2026-12-18",
+      "selectedSlot": 1,
+      "primaryKst": "10:43",
+      "primaryWindowKst": "10:43~+30분",
+      "fallbackKst": "10:57",
+      "fallbackWindowKst": "10:57~+45분",
+      "primaryCron": "43 1 * * *",
+      "fallbackCron": "57 1 * * *"
     }
   ],
   "actions": [
@@ -168,75 +168,81 @@
       "event": "schedule",
       "status": "in_progress",
       "conclusion": null,
-      "head_sha": "6028915443803dfb9b82109f040dc77996b3b2fe",
-      "created_at": "2026-12-03T16:23:50Z",
-      "html_url": "https://github.com/jiggyj744-ctrl/jiggyj744-ctrl.github.io/actions/runs/47150065003"
+      "head_sha": "045529f255e8d16be16c8c5beceb293f16c8237b",
+      "created_at": "2026-12-04T21:53:59Z",
+      "html_url": "https://github.com/jiggyj744-ctrl/jiggyj744-ctrl.github.io/actions/runs/47433030360"
     },
     {
       "name": "Hosted Template Blog Fallback",
       "event": "schedule",
       "status": "completed",
       "conclusion": "success",
-      "head_sha": "6028915443803dfb9b82109f040dc77996b3b2fe",
-      "created_at": "2026-12-03T15:44:08Z",
-      "html_url": "https://github.com/jiggyj744-ctrl/jiggyj744-ctrl.github.io/actions/runs/47142109479"
+      "head_sha": "045529f255e8d16be16c8c5beceb293f16c8237b",
+      "created_at": "2026-12-04T21:25:23Z",
+      "html_url": "https://github.com/jiggyj744-ctrl/jiggyj744-ctrl.github.io/actions/runs/47428463194"
     },
     {
       "name": "Continuous Share Blog Publishing",
       "event": "schedule",
       "status": "pending",
       "conclusion": null,
-      "head_sha": "6028915443803dfb9b82109f040dc77996b3b2fe",
-      "created_at": "2026-12-03T15:19:00Z",
-      "html_url": "https://github.com/jiggyj744-ctrl/jiggyj744-ctrl.github.io/actions/runs/47137063517"
+      "head_sha": "045529f255e8d16be16c8c5beceb293f16c8237b",
+      "created_at": "2026-12-04T21:12:54Z",
+      "html_url": "https://github.com/jiggyj744-ctrl/jiggyj744-ctrl.github.io/actions/runs/47426369205"
     },
     {
       "name": "Hosted Template Blog Fallback",
       "event": "schedule",
       "status": "completed",
       "conclusion": "success",
-      "head_sha": "6028915443803dfb9b82109f040dc77996b3b2fe",
-      "created_at": "2026-12-03T11:40:34Z",
-      "html_url": "https://github.com/jiggyj744-ctrl/jiggyj744-ctrl.github.io/actions/runs/47098204667"
+      "head_sha": "045529f255e8d16be16c8c5beceb293f16c8237b",
+      "created_at": "2026-12-04T18:03:14Z",
+      "html_url": "https://github.com/jiggyj744-ctrl/jiggyj744-ctrl.github.io/actions/runs/47393581856"
     },
     {
       "name": "Continuous Share Blog Publishing",
       "event": "schedule",
       "status": "completed",
       "conclusion": "cancelled",
-      "head_sha": "6028915443803dfb9b82109f040dc77996b3b2fe",
-      "created_at": "2026-12-03T11:18:07Z",
-      "html_url": "https://github.com/jiggyj744-ctrl/jiggyj744-ctrl.github.io/actions/runs/47094585542"
+      "head_sha": "045529f255e8d16be16c8c5beceb293f16c8237b",
+      "created_at": "2026-12-04T17:52:17Z",
+      "html_url": "https://github.com/jiggyj744-ctrl/jiggyj744-ctrl.github.io/actions/runs/47391636576"
     },
     {
       "name": "Hosted Template Blog Fallback",
       "event": "schedule",
       "status": "completed",
       "conclusion": "success",
-      "head_sha": "6028915443803dfb9b82109f040dc77996b3b2fe",
-      "created_at": "2026-12-03T08:19:37Z",
-      "html_url": "https://github.com/jiggyj744-ctrl/jiggyj744-ctrl.github.io/actions/runs/47065508913"
+      "head_sha": "045529f255e8d16be16c8c5beceb293f16c8237b",
+      "created_at": "2026-12-04T15:24:06Z",
+      "html_url": "https://github.com/jiggyj744-ctrl/jiggyj744-ctrl.github.io/actions/runs/47364405778"
     },
     {
       "name": "Continuous Share Blog Publishing",
       "event": "schedule",
       "status": "completed",
       "conclusion": "cancelled",
-      "head_sha": "6028915443803dfb9b82109f040dc77996b3b2fe",
-      "created_at": "2026-12-03T08:09:16Z",
-      "html_url": "https://github.com/jiggyj744-ctrl/jiggyj744-ctrl.github.io/actions/runs/47063987144"
+      "head_sha": "045529f255e8d16be16c8c5beceb293f16c8237b",
+      "created_at": "2026-12-04T15:18:11Z",
+      "html_url": "https://github.com/jiggyj744-ctrl/jiggyj744-ctrl.github.io/actions/runs/47363310262"
     },
     {
       "name": "Hosted Template Blog Fallback",
       "event": "schedule",
       "status": "completed",
       "conclusion": "success",
-      "head_sha": "6028915443803dfb9b82109f040dc77996b3b2fe",
-      "created_at": "2026-12-03T03:59:53Z",
-      "html_url": "https://github.com/jiggyj744-ctrl/jiggyj744-ctrl.github.io/actions/runs/47031885649"
+      "head_sha": "045529f255e8d16be16c8c5beceb293f16c8237b",
+      "created_at": "2026-12-04T11:35:33Z",
+      "html_url": "https://github.com/jiggyj744-ctrl/jiggyj744-ctrl.github.io/actions/runs/47326596571"
     }
   ],
   "publishedPosts": [
+    {
+      "title": "수원 상속지분 매도 전 확인자료",
+      "slug": "blog/suwon-inherited-share-review",
+      "publishedAt": "2026-12-04T06:02:12.178Z",
+      "url": "https://jiggyj744-ctrl.github.io/blog/suwon-inherited-share-review/"
+    },
     {
       "title": "수원 지분경매 사건번호 상담 항목",
       "slug": "blog/suwon-auction-case-review",
@@ -750,13 +756,6 @@
   ],
   "nextQueuedPosts": [
     {
-      "title": "수원 상속지분 매도 전 확인자료",
-      "keyword": "수원 상속지분 매도",
-      "category": "상속지분",
-      "priority": 6,
-      "slug": "blog/suwon-inherited-share-review"
-    },
-    {
       "title": "수원 공유지분 매도 상담 준비자료",
       "keyword": "수원 공유지분 매도",
       "category": "지역별 지분매입",
@@ -832,6 +831,13 @@
       "category": "토지지분",
       "priority": 7,
       "slug": "blog/daegu-land-share-review"
+    },
+    {
+      "title": "대전 아파트 공유지분 매도 상담 기준",
+      "keyword": "대전 아파트 공유지분 매도",
+      "category": "주거 지분",
+      "priority": 7,
+      "slug": "blog/daejeon-apartment-share-review"
     }
   ]
 }
