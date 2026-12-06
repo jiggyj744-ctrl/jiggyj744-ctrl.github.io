@@ -1,6 +1,14 @@
 {
   "runs": [
     {
+      "date": "2026-12-06T04:32:05.828Z",
+      "model": "template-cost-safe",
+      "count": 1,
+      "pages": [
+        "blog/ulsan-auction-case-review"
+      ]
+    },
+    {
       "date": "2026-12-05T10:06:20.973Z",
       "model": "template-cost-safe",
       "count": 1,
@@ -470,14 +478,6 @@
       "count": 1,
       "pages": [
         "blog/joint-name-property-share-review"
-      ]
-    },
-    {
-      "date": "2026-09-29T18:35:33.429Z",
-      "model": "template-cost-safe",
-      "count": 1,
-      "pages": [
-        "blog/incheon-share-purchase-documents"
       ]
     }
   ]
