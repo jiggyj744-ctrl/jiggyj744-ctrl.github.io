@@ -1,10 +1,10 @@
-# 지분매입 자동발행 운영 리포트 - 2026-12-08
+# 지분매입 자동발행 운영 리포트 - 2026-12-09
 
 ## 요약
 - 발행된 블로그 글: 90
 - 대기 중인 블로그 글: 31
-- 오늘 KST 발행 여부: Y
-- 오늘 발행 횟수: 1
+- 오늘 KST 발행 여부: N
+- 오늘 발행 횟수: 0
 - 최신 발행 URL: https://jiggyj744-ctrl.github.io/blog/ulsan-share-sale-consultation/
 - 색인 관리 URL: 20
 - 색인 critical/warning: 0 / 0
@@ -20,7 +20,6 @@
 ## 향후 14일 발행 슬롯
 | KST 날짜 | 선택 슬롯 | 1차 발행 창 | 보조 발행 창 |
 | --- | --- | --- | --- |
-| 2026-12-08 | 2 | 13:11~+30분 | 13:23~+45분 |
 | 2026-12-09 | 1 | 10:43~+30분 | 10:57~+45분 |
 | 2026-12-10 | 3 | 15:37~+30분 | 15:49~+45분 |
 | 2026-12-11 | 4 | 18:09~+30분 | 18:21~+45분 |
@@ -34,18 +33,19 @@
 | 2026-12-19 | 2 | 13:11~+30분 | 13:23~+45분 |
 | 2026-12-20 | 2 | 13:11~+30분 | 13:23~+45분 |
 | 2026-12-21 | 1 | 10:43~+30분 | 10:57~+45분 |
+| 2026-12-22 | 4 | 18:09~+30분 | 18:21~+45분 |
 
 ## 최근 GitHub Actions 상태
 | Workflow | Event | Status | Conclusion | Created |
 | --- | --- | --- | --- | --- |
-| Daily Share Site Operations Report | schedule | in_progress | - | 2026-12-08T03:25:23Z |
-| Hosted Template Blog Fallback | schedule | completed | success | 2026-12-08T02:51:44Z |
-| Continuous Share Blog Publishing | schedule | completed | success | 2026-12-08T02:37:11Z |
-| Hosted Template Blog Fallback | schedule | completed | success | 2026-12-07T22:56:37Z |
-| Continuous Share Blog Publishing | schedule | completed | success | 2026-12-07T22:43:43Z |
-| Hosted Template Blog Fallback | schedule | completed | success | 2026-12-07T20:15:39Z |
-| Continuous Share Blog Publishing | schedule | completed | success | 2026-12-07T20:08:32Z |
-| pages build and deployment | dynamic | completed | success | 2026-12-07T16:19:13Z |
+| Daily Share Site Operations Report | schedule | in_progress | - | 2026-12-09T00:35:48Z |
+| Hosted Template Blog Fallback | schedule | completed | success | 2026-12-08T23:58:09Z |
+| Continuous Share Blog Publishing | schedule | completed | success | 2026-12-08T23:47:39Z |
+| Hosted Template Blog Fallback | schedule | completed | success | 2026-12-08T21:24:38Z |
+| Continuous Share Blog Publishing | schedule | completed | success | 2026-12-08T21:17:13Z |
+| Hosted Template Blog Fallback | schedule | completed | success | 2026-12-08T19:06:58Z |
+| Continuous Share Blog Publishing | schedule | completed | success | 2026-12-08T18:59:28Z |
+| Hosted Template Blog Fallback | schedule | completed | success | 2026-12-08T15:41:50Z |
 
 ## 발행 완료 글
 | 발행시각 | 글 |
