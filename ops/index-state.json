@@ -1,6 +1,14 @@
 {
   "runs": [
     {
+      "date": "2026-12-09T22:18:57.749Z",
+      "model": "template-cost-safe",
+      "count": 1,
+      "pages": [
+        "blog/yongin-inherited-share-review"
+      ]
+    },
+    {
       "date": "2026-12-09T14:10:40.936Z",
       "model": "template-cost-safe",
       "count": 1,
@@ -470,14 +478,6 @@
       "count": 1,
       "pages": [
         "blog/partition-claim-notice-share-sale"
-      ]
-    },
-    {
-      "date": "2026-10-04T15:04:21.350Z",
-      "model": "template-cost-safe",
-      "count": 1,
-      "pages": [
-        "blog/parents-property-inherited-share-sale"
       ]
     }
   ]

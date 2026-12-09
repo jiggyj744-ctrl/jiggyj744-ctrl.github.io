@@ -1347,7 +1347,12 @@
       "category": "상속지분",
       "priority": 6,
       "slug": "blog/yongin-inherited-share-review",
-      "status": "queued"
+      "status": "published",
+      "lastPublished": "2026-12-09",
+      "publishedAt": "2026-12-09T22:18:57.740Z",
+      "url": "https://jiggyj744-ctrl.github.io/blog/yongin-inherited-share-review/",
+      "description": "용인 상속지분 매도 상황에서 공유지분 매입 가능성을 확인할 때 필요한 등기, 공유자, 점유, 사건번호 기준을 정리했습니다.",
+      "thumbnail": "/assets/blog/thumb-inherited-share.webp"
     },
     {
       "keyword": "용인 지분경매 사건번호",
