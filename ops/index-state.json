@@ -1,6 +1,14 @@
 {
   "runs": [
     {
+      "date": "2026-12-13T10:10:21.521Z",
+      "model": "template-cost-safe",
+      "count": 1,
+      "pages": [
+        "blog/daegu-apartment-share-review"
+      ]
+    },
+    {
       "date": "2026-12-12T06:31:08.783Z",
       "model": "template-cost-safe",
       "count": 1,
@@ -470,14 +478,6 @@
       "count": 1,
       "pages": [
         "blog/share-ratio-review-difference"
-      ]
-    },
-    {
-      "date": "2026-10-08T12:00:12.003Z",
-      "model": "template-cost-safe",
-      "count": 1,
-      "pages": [
-        "blog/share-auction-case-documents"
       ]
     }
   ]

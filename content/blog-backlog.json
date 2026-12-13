@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "posts": [
     {
       "keyword": "공유지분 매도",
@@ -1076,7 +1076,12 @@
       "category": "주거 지분",
       "priority": 7,
       "slug": "blog/daegu-apartment-share-review",
-      "status": "queued"
+      "status": "published",
+      "lastPublished": "2026-12-13",
+      "publishedAt": "2026-12-13T10:10:21.512Z",
+      "url": "https://jiggyj744-ctrl.github.io/blog/daegu-apartment-share-review/",
+      "description": "대구 아파트 공유지분 매도 상황에서 공유지분 매입 가능성을 확인할 때 필요한 등기, 공유자, 점유, 사건번호 기준을 정리했습니다.",
+      "thumbnail": "/assets/blog/thumb-share-sale.webp"
     },
     {
       "keyword": "대구 공유자 갈등 지분",
