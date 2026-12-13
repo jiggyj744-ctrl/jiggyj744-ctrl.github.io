@@ -1,10 +1,10 @@
-# 지분매입 자동발행 운영 리포트 - 2026-12-12
+# 지분매입 자동발행 운영 리포트 - 2026-12-13
 
 ## 요약
 - 발행된 블로그 글: 94
 - 대기 중인 블로그 글: 27
-- 오늘 KST 발행 여부: Y
-- 오늘 발행 횟수: 1
+- 오늘 KST 발행 여부: N
+- 오늘 발행 횟수: 0
 - 최신 발행 URL: https://jiggyj744-ctrl.github.io/blog/busan-land-share-review/
 - 색인 관리 URL: 20
 - 색인 critical/warning: 0 / 0
@@ -20,7 +20,6 @@
 ## 향후 14일 발행 슬롯
 | KST 날짜 | 선택 슬롯 | 1차 발행 창 | 보조 발행 창 |
 | --- | --- | --- | --- |
-| 2026-12-12 | 5 | 21:51~+30분 | 22:07~+45분 |
 | 2026-12-13 | 0 | 08:17~+30분 | 08:27~+45분 |
 | 2026-12-14 | 1 | 10:43~+30분 | 10:57~+45분 |
 | 2026-12-15 | 2 | 13:11~+30분 | 13:23~+45분 |
@@ -34,18 +33,19 @@
 | 2026-12-23 | 3 | 15:37~+30분 | 15:49~+45분 |
 | 2026-12-24 | 4 | 18:09~+30분 | 18:21~+45분 |
 | 2026-12-25 | 3 | 15:37~+30분 | 15:49~+45분 |
+| 2026-12-26 | 0 | 08:17~+30분 | 08:27~+45분 |
 
 ## 최근 GitHub Actions 상태
 | Workflow | Event | Status | Conclusion | Created |
 | --- | --- | --- | --- | --- |
-| Daily Share Site Operations Report | schedule | in_progress | - | 2026-12-12T06:59:28Z |
-| pages build and deployment | dynamic | completed | success | 2026-12-12T06:31:11Z |
-| Hosted Template Blog Fallback | schedule | completed | success | 2026-12-12T06:25:53Z |
-| Continuous Share Blog Publishing | schedule | queued | - | 2026-12-12T06:10:17Z |
-| Hosted Template Blog Fallback | schedule | completed | success | 2026-12-12T02:31:44Z |
-| Continuous Share Blog Publishing | schedule | completed | success | 2026-12-12T02:21:27Z |
-| Hosted Template Blog Fallback | schedule | completed | success | 2026-12-11T23:56:52Z |
-| Continuous Share Blog Publishing | schedule | completed | cancelled | 2026-12-11T23:53:00Z |
+| Daily Share Site Operations Report | schedule | in_progress | - | 2026-12-13T05:32:44Z |
+| Hosted Template Blog Fallback | schedule | completed | success | 2026-12-13T05:07:33Z |
+| Continuous Share Blog Publishing | schedule | pending | - | 2026-12-13T04:55:29Z |
+| Hosted Template Blog Fallback | schedule | completed | success | 2026-12-13T01:13:23Z |
+| Continuous Share Blog Publishing | schedule | completed | cancelled | 2026-12-13T01:04:24Z |
+| Hosted Template Blog Fallback | schedule | completed | success | 2026-12-12T22:45:12Z |
+| Continuous Share Blog Publishing | schedule | completed | cancelled | 2026-12-12T22:40:51Z |
+| Hosted Template Blog Fallback | schedule | completed | success | 2026-12-12T19:51:21Z |
 
 ## 발행 완료 글
 | 발행시각 | 글 |

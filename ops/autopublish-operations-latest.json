@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-12T06:59:40.802Z",
-  "kstDate": "2026-12-12",
+  "generatedAt": "2026-12-13T05:33:01.082Z",
+  "kstDate": "2026-12-13",
   "site": "https://jiggyj744-ctrl.github.io",
   "summary": {
     "publishedBlogPosts": 94,
     "queuedBlogPosts": 27,
-    "publishedToday": true,
-    "todayPublishCount": 1,
+    "publishedToday": false,
+    "todayPublishCount": 0,
     "latestPublishedUrl": "https://jiggyj744-ctrl.github.io/blog/busan-land-share-review/",
     "consoleUrls": 20,
     "diagnosticsCritical": 0,
@@ -21,16 +21,6 @@
     "duplicateGuard": "ops/index-state.json의 KST 날짜별 blog/* 발행 여부 확인"
   },
   "schedulePreview": [
-    {
-      "kstDate": "2026-12-12",
-      "selectedSlot": 5,
-      "primaryKst": "21:51",
-      "primaryWindowKst": "21:51~+30분",
-      "fallbackKst": "22:07",
-      "fallbackWindowKst": "22:07~+45분",
-      "primaryCron": "51 12 * * *",
-      "fallbackCron": "7 13 * * *"
-    },
     {
       "kstDate": "2026-12-13",
       "selectedSlot": 0,
@@ -160,6 +150,16 @@
       "fallbackWindowKst": "15:49~+45분",
       "primaryCron": "37 6 * * *",
       "fallbackCron": "49 6 * * *"
+    },
+    {
+      "kstDate": "2026-12-26",
+      "selectedSlot": 0,
+      "primaryKst": "08:17",
+      "primaryWindowKst": "08:17~+30분",
+      "fallbackKst": "08:27",
+      "fallbackWindowKst": "08:27~+45분",
+      "primaryCron": "17 23 * * *",
+      "fallbackCron": "27 23 * * *"
     }
   ],
   "actions": [
@@ -168,72 +168,72 @@
       "event": "schedule",
       "status": "in_progress",
       "conclusion": null,
-      "head_sha": "4948dd75b56c2a3fd4592d30a2c21acc82ef3274",
-      "created_at": "2026-12-12T06:59:28Z",
-      "html_url": "https://github.com/jiggyj744-ctrl/jiggyj744-ctrl.github.io/actions/runs/48944499547"
-    },
-    {
-      "name": "pages build and deployment",
-      "event": "dynamic",
-      "status": "completed",
-      "conclusion": "success",
-      "head_sha": "4948dd75b56c2a3fd4592d30a2c21acc82ef3274",
-      "created_at": "2026-12-12T06:31:11Z",
-      "html_url": "https://github.com/jiggyj744-ctrl/jiggyj744-ctrl.github.io/actions/runs/48941981423"
+      "head_sha": "21c48ce8cfd1a8e46c6a608bef6402de8f43ca4e",
+      "created_at": "2026-12-13T05:32:44Z",
+      "html_url": "https://github.com/jiggyj744-ctrl/jiggyj744-ctrl.github.io/actions/runs/49072151542"
     },
     {
       "name": "Hosted Template Blog Fallback",
       "event": "schedule",
       "status": "completed",
       "conclusion": "success",
-      "head_sha": "7961c089d2d8d9e10b89b7ccf1b42f33ac4aadbd",
-      "created_at": "2026-12-12T06:25:53Z",
-      "html_url": "https://github.com/jiggyj744-ctrl/jiggyj744-ctrl.github.io/actions/runs/48941500315"
+      "head_sha": "21c48ce8cfd1a8e46c6a608bef6402de8f43ca4e",
+      "created_at": "2026-12-13T05:07:33Z",
+      "html_url": "https://github.com/jiggyj744-ctrl/jiggyj744-ctrl.github.io/actions/runs/49070035194"
     },
     {
       "name": "Continuous Share Blog Publishing",
       "event": "schedule",
-      "status": "queued",
+      "status": "pending",
       "conclusion": null,
-      "head_sha": "7961c089d2d8d9e10b89b7ccf1b42f33ac4aadbd",
-      "created_at": "2026-12-12T06:10:17Z",
-      "html_url": "https://github.com/jiggyj744-ctrl/jiggyj744-ctrl.github.io/actions/runs/48940109196"
+      "head_sha": "21c48ce8cfd1a8e46c6a608bef6402de8f43ca4e",
+      "created_at": "2026-12-13T04:55:29Z",
+      "html_url": "https://github.com/jiggyj744-ctrl/jiggyj744-ctrl.github.io/actions/runs/49069027528"
     },
     {
       "name": "Hosted Template Blog Fallback",
       "event": "schedule",
       "status": "completed",
       "conclusion": "success",
-      "head_sha": "7961c089d2d8d9e10b89b7ccf1b42f33ac4aadbd",
-      "created_at": "2026-12-12T02:31:44Z",
-      "html_url": "https://github.com/jiggyj744-ctrl/jiggyj744-ctrl.github.io/actions/runs/48919720487"
-    },
-    {
-      "name": "Continuous Share Blog Publishing",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "head_sha": "7961c089d2d8d9e10b89b7ccf1b42f33ac4aadbd",
-      "created_at": "2026-12-12T02:21:27Z",
-      "html_url": "https://github.com/jiggyj744-ctrl/jiggyj744-ctrl.github.io/actions/runs/48918667016"
-    },
-    {
-      "name": "Hosted Template Blog Fallback",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "head_sha": "7961c089d2d8d9e10b89b7ccf1b42f33ac4aadbd",
-      "created_at": "2026-12-11T23:56:52Z",
-      "html_url": "https://github.com/jiggyj744-ctrl/jiggyj744-ctrl.github.io/actions/runs/48901980878"
+      "head_sha": "21c48ce8cfd1a8e46c6a608bef6402de8f43ca4e",
+      "created_at": "2026-12-13T01:13:23Z",
+      "html_url": "https://github.com/jiggyj744-ctrl/jiggyj744-ctrl.github.io/actions/runs/49049913851"
     },
     {
       "name": "Continuous Share Blog Publishing",
       "event": "schedule",
       "status": "completed",
       "conclusion": "cancelled",
-      "head_sha": "7961c089d2d8d9e10b89b7ccf1b42f33ac4aadbd",
-      "created_at": "2026-12-11T23:53:00Z",
-      "html_url": "https://github.com/jiggyj744-ctrl/jiggyj744-ctrl.github.io/actions/runs/48901481548"
+      "head_sha": "21c48ce8cfd1a8e46c6a608bef6402de8f43ca4e",
+      "created_at": "2026-12-13T01:04:24Z",
+      "html_url": "https://github.com/jiggyj744-ctrl/jiggyj744-ctrl.github.io/actions/runs/49049095201"
+    },
+    {
+      "name": "Hosted Template Blog Fallback",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "21c48ce8cfd1a8e46c6a608bef6402de8f43ca4e",
+      "created_at": "2026-12-12T22:45:12Z",
+      "html_url": "https://github.com/jiggyj744-ctrl/jiggyj744-ctrl.github.io/actions/runs/49036124583"
+    },
+    {
+      "name": "Continuous Share Blog Publishing",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "head_sha": "21c48ce8cfd1a8e46c6a608bef6402de8f43ca4e",
+      "created_at": "2026-12-12T22:40:51Z",
+      "html_url": "https://github.com/jiggyj744-ctrl/jiggyj744-ctrl.github.io/actions/runs/49035710795"
+    },
+    {
+      "name": "Hosted Template Blog Fallback",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "21c48ce8cfd1a8e46c6a608bef6402de8f43ca4e",
+      "created_at": "2026-12-12T19:51:21Z",
+      "html_url": "https://github.com/jiggyj744-ctrl/jiggyj744-ctrl.github.io/actions/runs/49018668329"
     }
   ],
   "publishedPosts": [
