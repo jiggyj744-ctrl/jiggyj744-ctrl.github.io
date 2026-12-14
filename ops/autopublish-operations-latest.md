@@ -1,11 +1,11 @@
-# 지분매입 자동발행 운영 리포트 - 2026-12-13
+# 지분매입 자동발행 운영 리포트 - 2026-12-14
 
 ## 요약
-- 발행된 블로그 글: 94
-- 대기 중인 블로그 글: 27
-- 오늘 KST 발행 여부: N
-- 오늘 발행 횟수: 0
-- 최신 발행 URL: https://jiggyj744-ctrl.github.io/blog/busan-land-share-review/
+- 발행된 블로그 글: 96
+- 대기 중인 블로그 글: 25
+- 오늘 KST 발행 여부: Y
+- 오늘 발행 횟수: 1
+- 최신 발행 URL: https://jiggyj744-ctrl.github.io/blog/daegu-co-owner-issue-review/
 - 색인 관리 URL: 20
 - 색인 critical/warning: 0 / 0
 - 블로그 내부링크 실패: 0
@@ -20,7 +20,6 @@
 ## 향후 14일 발행 슬롯
 | KST 날짜 | 선택 슬롯 | 1차 발행 창 | 보조 발행 창 |
 | --- | --- | --- | --- |
-| 2026-12-13 | 0 | 08:17~+30분 | 08:27~+45분 |
 | 2026-12-14 | 1 | 10:43~+30분 | 10:57~+45분 |
 | 2026-12-15 | 2 | 13:11~+30분 | 13:23~+45분 |
 | 2026-12-16 | 3 | 15:37~+30분 | 15:49~+45분 |
@@ -34,22 +33,25 @@
 | 2026-12-24 | 4 | 18:09~+30분 | 18:21~+45분 |
 | 2026-12-25 | 3 | 15:37~+30분 | 15:49~+45분 |
 | 2026-12-26 | 0 | 08:17~+30분 | 08:27~+45분 |
+| 2026-12-27 | 5 | 21:51~+30분 | 22:07~+45분 |
 
 ## 최근 GitHub Actions 상태
 | Workflow | Event | Status | Conclusion | Created |
 | --- | --- | --- | --- | --- |
-| Daily Share Site Operations Report | schedule | in_progress | - | 2026-12-13T05:32:44Z |
-| Hosted Template Blog Fallback | schedule | completed | success | 2026-12-13T05:07:33Z |
-| Continuous Share Blog Publishing | schedule | pending | - | 2026-12-13T04:55:29Z |
-| Hosted Template Blog Fallback | schedule | completed | success | 2026-12-13T01:13:23Z |
-| Continuous Share Blog Publishing | schedule | completed | cancelled | 2026-12-13T01:04:24Z |
-| Hosted Template Blog Fallback | schedule | completed | success | 2026-12-12T22:45:12Z |
-| Continuous Share Blog Publishing | schedule | completed | cancelled | 2026-12-12T22:40:51Z |
-| Hosted Template Blog Fallback | schedule | completed | success | 2026-12-12T19:51:21Z |
+| Daily Share Site Operations Report | schedule | in_progress | - | 2026-12-14T04:54:09Z |
+| Hosted Template Blog Fallback | schedule | completed | success | 2026-12-14T04:16:38Z |
+| Continuous Share Blog Publishing | schedule | pending | - | 2026-12-14T03:59:30Z |
+| Hosted Template Blog Fallback | schedule | completed | success | 2026-12-14T01:01:21Z |
+| Continuous Share Blog Publishing | schedule | completed | cancelled | 2026-12-14T00:44:28Z |
+| Hosted Template Blog Fallback | schedule | completed | success | 2026-12-13T22:19:44Z |
+| Continuous Share Blog Publishing | schedule | completed | cancelled | 2026-12-13T22:10:45Z |
+| Hosted Template Blog Fallback | schedule | completed | success | 2026-12-13T19:16:17Z |
 
 ## 발행 완료 글
 | 발행시각 | 글 |
 | --- | --- |
+| 2026-12-13T15:26:50.950Z | [대구 공유자 갈등이 있는 지분 상담 항목](https://jiggyj744-ctrl.github.io/blog/daegu-co-owner-issue-review/) |
+| 2026-12-13T10:10:21.512Z | [대구 아파트 공유지분 매도 상담 기준](https://jiggyj744-ctrl.github.io/blog/daegu-apartment-share-review/) |
 | 2026-12-12T06:31:08.768Z | [부산 토지 공유지분 매도 검토 항목](https://jiggyj744-ctrl.github.io/blog/busan-land-share-review/) |
 | 2026-12-11T03:06:06.723Z | [용인 공유지분 매도 상담 준비자료](https://jiggyj744-ctrl.github.io/blog/yongin-share-sale-consultation/) |
 | 2026-12-09T22:18:57.740Z | [용인 상속지분 매도 전 확인자료](https://jiggyj744-ctrl.github.io/blog/yongin-inherited-share-review/) |
@@ -148,8 +150,6 @@
 ## 다음 발행 대기 글
 | 우선순위 | 카테고리 | 키워드 | Slug |
 | --- | --- | --- | --- |
-| 7 | 주거 지분 | 대구 아파트 공유지분 매도 | blog/daegu-apartment-share-review |
-| 7 | 공유자 문제 | 대구 공유자 갈등 지분 | blog/daegu-co-owner-issue-review |
 | 7 | 토지지분 | 대구 토지 공유지분 매도 | blog/daegu-land-share-review |
 | 7 | 주거 지분 | 대전 아파트 공유지분 매도 | blog/daejeon-apartment-share-review |
 | 7 | 공유자 문제 | 대전 공유자 갈등 지분 | blog/daejeon-co-owner-issue-review |
@@ -160,6 +160,8 @@
 | 7 | 주거 지분 | 경기 아파트 공유지분 매도 | blog/gyeonggi-apartment-share-review |
 | 7 | 공유자 문제 | 경기 공유자 갈등 지분 | blog/gyeonggi-co-owner-issue-review |
 | 7 | 토지지분 | 경기 토지 공유지분 매도 | blog/gyeonggi-land-share-review |
+| 7 | 주거 지분 | 인천 아파트 공유지분 매도 | blog/incheon-apartment-share-review |
+| 7 | 공유자 문제 | 인천 공유자 갈등 지분 | blog/incheon-co-owner-issue-review |
 
 ## 운영 판정
 기술 검증은 색인 readiness, 내부링크 검사, 라이브 검증을 통과해야 한다. 실제 색인 반영 여부는 Google Search Console과 Naver Search Advisor의 로그인 콘솔 결과로만 확정한다.
