@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-14T04:54:15.801Z",
-  "kstDate": "2026-12-14",
+  "generatedAt": "2026-12-15T11:16:29.072Z",
+  "kstDate": "2026-12-15",
   "site": "https://jiggyj744-ctrl.github.io",
   "summary": {
-    "publishedBlogPosts": 96,
-    "queuedBlogPosts": 25,
+    "publishedBlogPosts": 97,
+    "queuedBlogPosts": 24,
     "publishedToday": true,
     "todayPublishCount": 1,
-    "latestPublishedUrl": "https://jiggyj744-ctrl.github.io/blog/daegu-co-owner-issue-review/",
+    "latestPublishedUrl": "https://jiggyj744-ctrl.github.io/blog/daegu-land-share-review/",
     "consoleUrls": 20,
     "diagnosticsCritical": 0,
     "diagnosticsWarning": 0,
@@ -21,16 +21,6 @@
     "duplicateGuard": "ops/index-state.json의 KST 날짜별 blog/* 발행 여부 확인"
   },
   "schedulePreview": [
-    {
-      "kstDate": "2026-12-14",
-      "selectedSlot": 1,
-      "primaryKst": "10:43",
-      "primaryWindowKst": "10:43~+30분",
-      "fallbackKst": "10:57",
-      "fallbackWindowKst": "10:57~+45분",
-      "primaryCron": "43 1 * * *",
-      "fallbackCron": "57 1 * * *"
-    },
     {
       "kstDate": "2026-12-15",
       "selectedSlot": 2,
@@ -160,83 +150,26 @@
       "fallbackWindowKst": "22:07~+45분",
       "primaryCron": "51 12 * * *",
       "fallbackCron": "7 13 * * *"
+    },
+    {
+      "kstDate": "2026-12-28",
+      "selectedSlot": 4,
+      "primaryKst": "18:09",
+      "primaryWindowKst": "18:09~+30분",
+      "fallbackKst": "18:21",
+      "fallbackWindowKst": "18:21~+45분",
+      "primaryCron": "9 9 * * *",
+      "fallbackCron": "21 9 * * *"
     }
   ],
-  "actions": [
-    {
-      "name": "Daily Share Site Operations Report",
-      "event": "schedule",
-      "status": "in_progress",
-      "conclusion": null,
-      "head_sha": "b51e3520a4bd4350727c94544727d9a34e0e8cec",
-      "created_at": "2026-12-14T04:54:09Z",
-      "html_url": "https://github.com/jiggyj744-ctrl/jiggyj744-ctrl.github.io/actions/runs/49215496851"
-    },
-    {
-      "name": "Hosted Template Blog Fallback",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "head_sha": "b51e3520a4bd4350727c94544727d9a34e0e8cec",
-      "created_at": "2026-12-14T04:16:38Z",
-      "html_url": "https://github.com/jiggyj744-ctrl/jiggyj744-ctrl.github.io/actions/runs/49211132751"
-    },
-    {
-      "name": "Continuous Share Blog Publishing",
-      "event": "schedule",
-      "status": "pending",
-      "conclusion": null,
-      "head_sha": "b51e3520a4bd4350727c94544727d9a34e0e8cec",
-      "created_at": "2026-12-14T03:59:30Z",
-      "html_url": "https://github.com/jiggyj744-ctrl/jiggyj744-ctrl.github.io/actions/runs/49209102471"
-    },
-    {
-      "name": "Hosted Template Blog Fallback",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "head_sha": "b51e3520a4bd4350727c94544727d9a34e0e8cec",
-      "created_at": "2026-12-14T01:01:21Z",
-      "html_url": "https://github.com/jiggyj744-ctrl/jiggyj744-ctrl.github.io/actions/runs/49188855948"
-    },
-    {
-      "name": "Continuous Share Blog Publishing",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "cancelled",
-      "head_sha": "b51e3520a4bd4350727c94544727d9a34e0e8cec",
-      "created_at": "2026-12-14T00:44:28Z",
-      "html_url": "https://github.com/jiggyj744-ctrl/jiggyj744-ctrl.github.io/actions/runs/49187012603"
-    },
-    {
-      "name": "Hosted Template Blog Fallback",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "head_sha": "b51e3520a4bd4350727c94544727d9a34e0e8cec",
-      "created_at": "2026-12-13T22:19:44Z",
-      "html_url": "https://github.com/jiggyj744-ctrl/jiggyj744-ctrl.github.io/actions/runs/49171688832"
-    },
-    {
-      "name": "Continuous Share Blog Publishing",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "cancelled",
-      "head_sha": "b51e3520a4bd4350727c94544727d9a34e0e8cec",
-      "created_at": "2026-12-13T22:10:45Z",
-      "html_url": "https://github.com/jiggyj744-ctrl/jiggyj744-ctrl.github.io/actions/runs/49170729234"
-    },
-    {
-      "name": "Hosted Template Blog Fallback",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "head_sha": "b51e3520a4bd4350727c94544727d9a34e0e8cec",
-      "created_at": "2026-12-13T19:16:17Z",
-      "html_url": "https://github.com/jiggyj744-ctrl/jiggyj744-ctrl.github.io/actions/runs/49152111828"
-    }
-  ],
+  "actions": [],
   "publishedPosts": [
+    {
+      "title": "대구 토지 공유지분 매도 검토 항목",
+      "slug": "blog/daegu-land-share-review",
+      "publishedAt": "2026-12-14T21:34:42.143Z",
+      "url": "https://jiggyj744-ctrl.github.io/blog/daegu-land-share-review/"
+    },
     {
       "title": "대구 공유자 갈등이 있는 지분 상담 항목",
       "slug": "blog/daegu-co-owner-issue-review",
@@ -816,13 +749,6 @@
   ],
   "nextQueuedPosts": [
     {
-      "title": "대구 토지 공유지분 매도 검토 항목",
-      "keyword": "대구 토지 공유지분 매도",
-      "category": "토지지분",
-      "priority": 7,
-      "slug": "blog/daegu-land-share-review"
-    },
-    {
       "title": "대전 아파트 공유지분 매도 상담 기준",
       "keyword": "대전 아파트 공유지분 매도",
       "category": "주거 지분",
@@ -898,6 +824,13 @@
       "category": "공유자 문제",
       "priority": 7,
       "slug": "blog/incheon-co-owner-issue-review"
+    },
+    {
+      "title": "인천 토지 공유지분 매도 검토 항목",
+      "keyword": "인천 토지 공유지분 매도",
+      "category": "토지지분",
+      "priority": 7,
+      "slug": "blog/incheon-land-share-review"
     }
   ]
 }
