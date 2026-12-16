@@ -1,6 +1,14 @@
 {
   "runs": [
     {
+      "date": "2026-12-16T03:05:49.519Z",
+      "model": "template-cost-safe",
+      "count": 1,
+      "pages": [
+        "blog/daejeon-apartment-share-review"
+      ]
+    },
+    {
       "date": "2026-12-14T21:34:42.152Z",
       "model": "template-cost-safe",
       "count": 1,
@@ -470,14 +478,6 @@
       "count": 1,
       "pages": [
         "blog/villa-share-sale-review"
-      ]
-    },
-    {
-      "date": "2026-10-11T11:09:22.329Z",
-      "model": "template-cost-safe",
-      "count": 1,
-      "pages": [
-        "blog/vacant-land-share-review"
       ]
     }
   ]
