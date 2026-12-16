@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-15T11:16:29.072Z",
-  "kstDate": "2026-12-15",
+  "generatedAt": "2026-12-16T06:56:00.148Z",
+  "kstDate": "2026-12-16",
   "site": "https://jiggyj744-ctrl.github.io",
   "summary": {
-    "publishedBlogPosts": 97,
-    "queuedBlogPosts": 24,
+    "publishedBlogPosts": 98,
+    "queuedBlogPosts": 23,
     "publishedToday": true,
     "todayPublishCount": 1,
-    "latestPublishedUrl": "https://jiggyj744-ctrl.github.io/blog/daegu-land-share-review/",
+    "latestPublishedUrl": "https://jiggyj744-ctrl.github.io/blog/daejeon-apartment-share-review/",
     "consoleUrls": 20,
     "diagnosticsCritical": 0,
     "diagnosticsWarning": 0,
@@ -21,16 +21,6 @@
     "duplicateGuard": "ops/index-state.json의 KST 날짜별 blog/* 발행 여부 확인"
   },
   "schedulePreview": [
-    {
-      "kstDate": "2026-12-15",
-      "selectedSlot": 2,
-      "primaryKst": "13:11",
-      "primaryWindowKst": "13:11~+30분",
-      "fallbackKst": "13:23",
-      "fallbackWindowKst": "13:23~+45분",
-      "primaryCron": "11 4 * * *",
-      "fallbackCron": "23 4 * * *"
-    },
     {
       "kstDate": "2026-12-16",
       "selectedSlot": 3,
@@ -160,10 +150,26 @@
       "fallbackWindowKst": "18:21~+45분",
       "primaryCron": "9 9 * * *",
       "fallbackCron": "21 9 * * *"
+    },
+    {
+      "kstDate": "2026-12-29",
+      "selectedSlot": 3,
+      "primaryKst": "15:37",
+      "primaryWindowKst": "15:37~+30분",
+      "fallbackKst": "15:49",
+      "fallbackWindowKst": "15:49~+45분",
+      "primaryCron": "37 6 * * *",
+      "fallbackCron": "49 6 * * *"
     }
   ],
   "actions": [],
   "publishedPosts": [
+    {
+      "title": "대전 아파트 공유지분 매도 상담 기준",
+      "slug": "blog/daejeon-apartment-share-review",
+      "publishedAt": "2026-12-16T03:05:49.510Z",
+      "url": "https://jiggyj744-ctrl.github.io/blog/daejeon-apartment-share-review/"
+    },
     {
       "title": "대구 토지 공유지분 매도 검토 항목",
       "slug": "blog/daegu-land-share-review",
@@ -749,13 +755,6 @@
   ],
   "nextQueuedPosts": [
     {
-      "title": "대전 아파트 공유지분 매도 상담 기준",
-      "keyword": "대전 아파트 공유지분 매도",
-      "category": "주거 지분",
-      "priority": 7,
-      "slug": "blog/daejeon-apartment-share-review"
-    },
-    {
       "title": "대전 공유자 갈등이 있는 지분 상담 항목",
       "keyword": "대전 공유자 갈등 지분",
       "category": "공유자 문제",
@@ -831,6 +830,13 @@
       "category": "토지지분",
       "priority": 7,
       "slug": "blog/incheon-land-share-review"
+    },
+    {
+      "title": "서울 아파트 공유지분 매도 상담 기준",
+      "keyword": "서울 아파트 공유지분 매도",
+      "category": "주거 지분",
+      "priority": 7,
+      "slug": "blog/seoul-apartment-share-review"
     }
   ]
 }

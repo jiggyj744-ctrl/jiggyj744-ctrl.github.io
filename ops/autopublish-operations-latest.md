@@ -1,11 +1,11 @@
-# 지분매입 자동발행 운영 리포트 - 2026-12-15
+# 지분매입 자동발행 운영 리포트 - 2026-12-16
 
 ## 요약
-- 발행된 블로그 글: 97
-- 대기 중인 블로그 글: 24
+- 발행된 블로그 글: 98
+- 대기 중인 블로그 글: 23
 - 오늘 KST 발행 여부: Y
 - 오늘 발행 횟수: 1
-- 최신 발행 URL: https://jiggyj744-ctrl.github.io/blog/daegu-land-share-review/
+- 최신 발행 URL: https://jiggyj744-ctrl.github.io/blog/daejeon-apartment-share-review/
 - 색인 관리 URL: 20
 - 색인 critical/warning: 0 / 0
 - 블로그 내부링크 실패: 0
@@ -20,7 +20,6 @@
 ## 향후 14일 발행 슬롯
 | KST 날짜 | 선택 슬롯 | 1차 발행 창 | 보조 발행 창 |
 | --- | --- | --- | --- |
-| 2026-12-15 | 2 | 13:11~+30분 | 13:23~+45분 |
 | 2026-12-16 | 3 | 15:37~+30분 | 15:49~+45분 |
 | 2026-12-17 | 4 | 18:09~+30분 | 18:21~+45분 |
 | 2026-12-18 | 1 | 10:43~+30분 | 10:57~+45분 |
@@ -34,6 +33,7 @@
 | 2026-12-26 | 0 | 08:17~+30분 | 08:27~+45분 |
 | 2026-12-27 | 5 | 21:51~+30분 | 22:07~+45분 |
 | 2026-12-28 | 4 | 18:09~+30분 | 18:21~+45분 |
+| 2026-12-29 | 3 | 15:37~+30분 | 15:49~+45분 |
 
 ## 최근 GitHub Actions 상태
 | Workflow | Event | Status | Conclusion | Created |
@@ -43,6 +43,7 @@
 ## 발행 완료 글
 | 발행시각 | 글 |
 | --- | --- |
+| 2026-12-16T03:05:49.510Z | [대전 아파트 공유지분 매도 상담 기준](https://jiggyj744-ctrl.github.io/blog/daejeon-apartment-share-review/) |
 | 2026-12-14T21:34:42.143Z | [대구 토지 공유지분 매도 검토 항목](https://jiggyj744-ctrl.github.io/blog/daegu-land-share-review/) |
 | 2026-12-13T15:26:50.950Z | [대구 공유자 갈등이 있는 지분 상담 항목](https://jiggyj744-ctrl.github.io/blog/daegu-co-owner-issue-review/) |
 | 2026-12-13T10:10:21.512Z | [대구 아파트 공유지분 매도 상담 기준](https://jiggyj744-ctrl.github.io/blog/daegu-apartment-share-review/) |
@@ -144,7 +145,6 @@
 ## 다음 발행 대기 글
 | 우선순위 | 카테고리 | 키워드 | Slug |
 | --- | --- | --- | --- |
-| 7 | 주거 지분 | 대전 아파트 공유지분 매도 | blog/daejeon-apartment-share-review |
 | 7 | 공유자 문제 | 대전 공유자 갈등 지분 | blog/daejeon-co-owner-issue-review |
 | 7 | 토지지분 | 대전 토지 공유지분 매도 | blog/daejeon-land-share-review |
 | 7 | 주거 지분 | 광주 아파트 공유지분 매도 | blog/gwangju-apartment-share-review |
@@ -156,6 +156,7 @@
 | 7 | 주거 지분 | 인천 아파트 공유지분 매도 | blog/incheon-apartment-share-review |
 | 7 | 공유자 문제 | 인천 공유자 갈등 지분 | blog/incheon-co-owner-issue-review |
 | 7 | 토지지분 | 인천 토지 공유지분 매도 | blog/incheon-land-share-review |
+| 7 | 주거 지분 | 서울 아파트 공유지분 매도 | blog/seoul-apartment-share-review |
 
 ## 운영 판정
 기술 검증은 색인 readiness, 내부링크 검사, 라이브 검증을 통과해야 한다. 실제 색인 반영 여부는 Google Search Console과 Naver Search Advisor의 로그인 콘솔 결과로만 확정한다.
