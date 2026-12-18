@@ -1,11 +1,11 @@
-# 지분매입 자동발행 운영 리포트 - 2026-12-18
+# 지분매입 자동발행 운영 리포트 - 2026-12-19
 
 ## 요약
-- 발행된 블로그 글: 99
-- 대기 중인 블로그 글: 22
+- 발행된 블로그 글: 100
+- 대기 중인 블로그 글: 21
 - 오늘 KST 발행 여부: N
 - 오늘 발행 횟수: 0
-- 최신 발행 URL: https://jiggyj744-ctrl.github.io/blog/daejeon-co-owner-issue-review/
+- 최신 발행 URL: https://jiggyj744-ctrl.github.io/blog/daejeon-land-share-review/
 - 색인 관리 URL: 20
 - 색인 critical/warning: 0 / 0
 - 블로그 내부링크 실패: 0
@@ -20,7 +20,6 @@
 ## 향후 14일 발행 슬롯
 | KST 날짜 | 선택 슬롯 | 1차 발행 창 | 보조 발행 창 |
 | --- | --- | --- | --- |
-| 2026-12-18 | 1 | 10:43~+30분 | 10:57~+45분 |
 | 2026-12-19 | 2 | 13:11~+30분 | 13:23~+45분 |
 | 2026-12-20 | 2 | 13:11~+30분 | 13:23~+45분 |
 | 2026-12-21 | 1 | 10:43~+30분 | 10:57~+45분 |
@@ -34,22 +33,24 @@
 | 2026-12-29 | 3 | 15:37~+30분 | 15:49~+45분 |
 | 2026-12-30 | 1 | 10:43~+30분 | 10:57~+45분 |
 | 2026-12-31 | 2 | 13:11~+30분 | 13:23~+45분 |
+| 2027-01-01 | 0 | 08:17~+30분 | 08:27~+45분 |
 
 ## 최근 GitHub Actions 상태
 | Workflow | Event | Status | Conclusion | Created |
 | --- | --- | --- | --- | --- |
-| Daily Share Site Operations Report | schedule | in_progress | - | 2026-12-17T18:53:21Z |
-| Hosted Template Blog Fallback | schedule | completed | success | 2026-12-17T18:15:42Z |
-| Continuous Share Blog Publishing | schedule | completed | success | 2026-12-17T18:04:10Z |
-| Hosted Template Blog Fallback | schedule | completed | success | 2026-12-17T15:50:35Z |
-| Continuous Share Blog Publishing | schedule | completed | success | 2026-12-17T15:44:21Z |
-| Hosted Template Blog Fallback | schedule | completed | success | 2026-12-17T13:49:35Z |
-| Continuous Share Blog Publishing | schedule | completed | success | 2026-12-17T13:42:31Z |
-| Hosted Template Blog Fallback | schedule | completed | success | 2026-12-17T11:04:54Z |
+| Daily Share Site Operations Report | schedule | in_progress | - | 2026-12-18T18:42:40Z |
+| Hosted Template Blog Fallback | schedule | completed | success | 2026-12-18T18:00:02Z |
+| Continuous Share Blog Publishing | schedule | pending | - | 2026-12-18T17:53:52Z |
+| Hosted Template Blog Fallback | schedule | completed | success | 2026-12-18T15:48:05Z |
+| Continuous Share Blog Publishing | schedule | completed | cancelled | 2026-12-18T15:41:28Z |
+| Hosted Template Blog Fallback | schedule | completed | success | 2026-12-18T13:26:21Z |
+| Continuous Share Blog Publishing | schedule | completed | cancelled | 2026-12-18T13:16:56Z |
+| Hosted Template Blog Fallback | schedule | completed | success | 2026-12-18T10:39:13Z |
 
 ## 발행 완료 글
 | 발행시각 | 글 |
 | --- | --- |
+| 2026-12-18T07:54:36.751Z | [대전 토지 공유지분 매도 검토 항목](https://jiggyj744-ctrl.github.io/blog/daejeon-land-share-review/) |
 | 2026-12-16T20:05:05.329Z | [대전 공유자 갈등이 있는 지분 상담 항목](https://jiggyj744-ctrl.github.io/blog/daejeon-co-owner-issue-review/) |
 | 2026-12-16T03:05:49.510Z | [대전 아파트 공유지분 매도 상담 기준](https://jiggyj744-ctrl.github.io/blog/daejeon-apartment-share-review/) |
 | 2026-12-14T21:34:42.143Z | [대구 토지 공유지분 매도 검토 항목](https://jiggyj744-ctrl.github.io/blog/daegu-land-share-review/) |
@@ -153,7 +154,6 @@
 ## 다음 발행 대기 글
 | 우선순위 | 카테고리 | 키워드 | Slug |
 | --- | --- | --- | --- |
-| 7 | 토지지분 | 대전 토지 공유지분 매도 | blog/daejeon-land-share-review |
 | 7 | 주거 지분 | 광주 아파트 공유지분 매도 | blog/gwangju-apartment-share-review |
 | 7 | 공유자 문제 | 광주 공유자 갈등 지분 | blog/gwangju-co-owner-issue-review |
 | 7 | 토지지분 | 광주 토지 공유지분 매도 | blog/gwangju-land-share-review |
@@ -165,6 +165,7 @@
 | 7 | 토지지분 | 인천 토지 공유지분 매도 | blog/incheon-land-share-review |
 | 7 | 주거 지분 | 서울 아파트 공유지분 매도 | blog/seoul-apartment-share-review |
 | 7 | 공유자 문제 | 서울 공유자 갈등 지분 | blog/seoul-co-owner-issue-review |
+| 7 | 토지지분 | 서울 토지 공유지분 매도 | blog/seoul-land-share-review |
 
 ## 운영 판정
 기술 검증은 색인 readiness, 내부링크 검사, 라이브 검증을 통과해야 한다. 실제 색인 반영 여부는 Google Search Console과 Naver Search Advisor의 로그인 콘솔 결과로만 확정한다.
