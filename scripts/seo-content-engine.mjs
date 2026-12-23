@@ -202,23 +202,8 @@ function readJson(file) { return JSON.parse(fs.readFileSync(file, "utf8")); }
 function writeJson(file, value) { fs.writeFileSync(file, JSON.stringify(value, null, 2) + "\n", "utf8"); }
 function escapeHtml(value) { return String(value ?? "").replace(/[&<>\"]/g, (char) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;" }[char])); }
 
-function ensureBlogBacklogQueue(state) {
-  const queuedCount = state.posts.filter((item) => ["queued", "improve"].includes(item.status)).length;
-  if (queuedCount >= 20) return;
-  const seen = new Set(state.posts.map((item) => item.slug));
-  const candidates = buildBlogBacklogCandidates();
-  const added = [];
-  for (const candidate of candidates) {
-    if (seen.has(candidate.slug)) continue;
-    state.posts.push(candidate);
-    seen.add(candidate.slug);
-    added.push(candidate);
-    if (queuedCount + added.length >= 40) break;
-  }
-  if (!added.length) return;
-  state.updated = today;
-  writeJson("content/blog-backlog.json", state);
-  console.log("blog backlog refilled " + added.length + " post(s)");
+function ensureBlogBacklogQueue() {
+  return;
 }
 
 function buildBlogBacklogCandidates() {
@@ -370,7 +355,25 @@ function normalizeBlogPost(item, generated) {
   const sections = normalizeBlogSections(source.sections?.length ? source.sections : fallback.sections);
   const checklist = Array.isArray(source.checklist) && source.checklist.length ? source.checklist.map(String) : fallback.checklist;
   const faqs = Array.isArray(source.faqs) && source.faqs.length ? source.faqs : fallback.faqs;
-  return { slug: cleanSlug(item.slug), keyword: item.keyword, category: source.category || item.category || "지분매입 블로그", title: source.title || fallback.title, description: source.description || fallback.description, h1: source.h1 || item.title || item.keyword, eyebrow: source.eyebrow || item.category || "지분매입 블로그", excerpt: source.excerpt || fallback.excerpt, thumbnail: source.thumbnail || item.thumbnail || "", publishedAt: item.publishedAt || new Date().toISOString(), sections, checklist, faqs };
+  return {
+    slug: cleanSlug(item.slug),
+    keyword: item.keyword,
+    category: source.category || item.category || "지분매입 블로그",
+    defaultType: source.defaultType || item.defaultType || "",
+    title: source.title || fallback.title,
+    description: source.description || fallback.description,
+    h1: source.h1 || item.title || item.keyword,
+    eyebrow: source.eyebrow || item.category || "지분매입 블로그",
+    excerpt: source.excerpt || fallback.excerpt,
+    thumbnail: source.thumbnail || item.thumbnail || "",
+    publishedAt: source.publishedAt || item.publishedAt || new Date().toISOString(),
+    updatedAt: source.updatedAt || item.updatedAt || today,
+    bluf: source.bluf || null,
+    table: source.table || null,
+    sections,
+    checklist,
+    faqs,
+  };
 }
 function normalizeBlogSections(sections) {
   return sections.map((section, index) => {
@@ -395,7 +398,12 @@ function persistBlogSource(item, generated, post) {
     eyebrow: post.eyebrow,
     excerpt: post.excerpt,
     category: post.category,
+    defaultType: post.defaultType || "",
     thumbnail: blogImageFor(post),
+    publishedAt: post.publishedAt,
+    updatedAt: post.updatedAt || today,
+    ...(post.bluf ? { bluf: post.bluf } : {}),
+    ...(post.table ? { table: post.table } : {}),
     sections: post.sections,
     checklist: post.checklist,
     faqs: post.faqs,
@@ -464,6 +472,8 @@ function renderBlogPost(post) {
   const image = blogImageFor(post);
   const absoluteImage = siteBase + image;
   const related = relatedBlogPosts(post, 4);
+  const blufHtml = post.bluf ? `<div class="bluf-box"><strong>${escapeHtml(post.bluf.label || "핵심 요약")}</strong><p>${escapeHtml(post.bluf.answer)}</p>${Array.isArray(post.bluf.points) && post.bluf.points.length ? `<ul>${post.bluf.points.map((pt) => `<li>${escapeHtml(pt)}</li>`).join("")}</ul>` : ""}</div>` : "";
+  const tableHtml = post.table ? `<div class="geo-table-wrap"><table class="geo-table"><caption>${escapeHtml(post.table.caption)}</caption><thead><tr>${post.table.headers.map((h) => `<th scope="col">${escapeHtml(h)}</th>`).join("")}</tr></thead><tbody>${post.table.rows.map((row) => `<tr>${row.map((cell) => `<td>${escapeHtml(cell)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>` : "";
   const sections = post.sections.map((section, index) => `<section class="blog-article-section">
         <p class="eyebrow">검토 노트 ${String(index + 1).padStart(2, "0")}</p>
         <h2>${escapeHtml(section.heading)}</h2>
@@ -471,8 +481,11 @@ function renderBlogPost(post) {
       </section>`).join("");
   const checklist = post.checklist.map((item) => `<li><i data-lucide="check"></i><span>${escapeHtml(item)}</span></li>`).join("");
   const faq = post.faqs.map((item) => `<details><summary>${escapeHtml(item.q)}</summary><p>${escapeHtml(item.a)}</p></details>`).join("");
-  const blogJson = JSON.stringify({ "@context": "https://schema.org", "@type": "BlogPosting", headline: post.h1, description: post.description, url, datePublished: post.publishedAt, dateModified: new Date().toISOString(), inLanguage: "ko-KR", author: { "@type": "Organization", name: facts.site_name }, publisher: { "@type": "Organization", name: facts.site_name, telephone: facts.phone }, mainEntityOfPage: url, image: absoluteImage });
+  const modifiedDate = post.updatedAt || today;
+  const blogJson = JSON.stringify({ "@context": "https://schema.org", "@type": "BlogPosting", headline: post.h1, description: post.description, url, datePublished: post.publishedAt, dateModified: modifiedDate, inLanguage: "ko-KR", author: { "@type": "Organization", name: facts.site_name }, publisher: { "@type": "Organization", name: facts.site_name, telephone: facts.phone }, mainEntityOfPage: url, image: absoluteImage });
   const faqJson = JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: post.faqs.map((item) => ({ "@type": "Question", name: item.q, acceptedAnswer: { "@type": "Answer", text: item.a } })) });
+  const breadcrumbJson = JSON.stringify({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "홈", item: `${siteBase}/` }, { "@type": "ListItem", position: 2, name: "블로그", item: `${siteBase}/blog/` }, { "@type": "ListItem", position: 3, name: post.h1, item: url }] });
+  const consultTarget = post.defaultType ? `/?type=${encodeURIComponent(post.defaultType)}#consult` : "/#consult";
   return `<!doctype html>
 <html lang="ko">
 <head>
@@ -493,10 +506,12 @@ function renderBlogPost(post) {
   <meta name="theme-color" content="#173b35">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preload" as="image" href="${image}">
-  <link rel="alternate" type="application/rss+xml" title="Jauction 지분매입 블로그 RSS" href="/feed.xml">
+  <link rel="alternate" type="application/rss+xml" title="Jauction 지분매입 블로그 RSS" href="/rss.xml">
+  <link rel="alternate" type="application/rss+xml" title="Jauction 지분매입 블로그 Feed" href="/feed.xml">
   <link rel="stylesheet" href="/assets/styles.css?v=${assetVersion}">
   <script type="application/ld+json">${blogJson}</script>
   <script type="application/ld+json">${faqJson}</script>
+  <script type="application/ld+json">${breadcrumbJson}</script>
   <meta name="naver-site-verification" content="3bf2b707098dc68bbe5e8db7aad10955cad77bc0" />
 </head>
 <body>
@@ -505,11 +520,15 @@ function renderBlogPost(post) {
   <main id="main">
     <section class="blog-detail-hero">
       <div class="blog-detail-copy">
+        <nav class="breadcrumb" aria-label="현재 위치">
+          <a href="/">홈</a><span aria-hidden="true">/</span><a href="/blog/">블로그</a><span aria-hidden="true">/</span><span>${escapeHtml(post.category)}</span>
+        </nav>
         <p class="eyebrow">${escapeHtml(post.eyebrow)}</p>
         <h1>${escapeHtml(post.h1)}</h1>
         <p class="lead">${escapeHtml(post.excerpt)}</p>
+        <p class="blog-meta-date">최종 검토 기준일: ${escapeHtml(modifiedDate)}</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="/#consult"><i data-lucide="file-search"></i><span>무료 검토 요청</span></a>
+          <a class="btn btn-primary" href="${consultTarget}"><i data-lucide="file-search"></i><span>무료 검토 요청</span></a>
           <a class="btn btn-secondary" href="/blog/"><i data-lucide="book-open"></i><span>블로그 목록</span></a>
         </div>
       </div>
@@ -519,6 +538,8 @@ function renderBlogPost(post) {
     </section>
     <section class="blog-body-band">
       <article class="blog-article">
+        ${blufHtml}
+        ${tableHtml}
         ${sections}
         <aside class="blog-checklist" aria-label="상담 전 확인자료">
           <p class="eyebrow">상담 전 확인자료</p>
@@ -530,7 +551,7 @@ function renderBlogPost(post) {
             <p class="eyebrow">무료 1차 접수</p>
             <h2>주소나 사건번호만 있어도 검토를 시작할 수 있습니다</h2>
           </div>
-          <a class="btn btn-primary" href="/#consult"><i data-lucide="clipboard-check"></i><span>상담신청 메일 보내기</span></a>
+          <a class="btn btn-primary" href="${consultTarget}"><i data-lucide="clipboard-check"></i><span>상담신청 메일 보내기</span></a>
         </div>
       </article>
     </section>
@@ -701,13 +722,13 @@ function renderBlogCategoryIndex(category, posts) {
 `;
 }
 function siteHeader() {
-  return `<header class="site-header"><a class="brand" href="/" aria-label="${escapeHtml(facts.site_name)} 홈"><span class="brand-mark">J</span><span class="brand-text">Jauction 지분매입</span></a><nav class="primary-nav" aria-label="주요 메뉴"><a href="/#screening">검토 기준</a><a href="/#services">서비스</a><a href="/blog/">블로그</a><a href="/faq/">FAQ</a></nav><a class="header-call" href="tel:${facts.phone}"><i data-lucide="phone"></i><span>${facts.phone}</span></a></header>`;
+  return `<header class="site-header"><a class="brand" href="/" aria-label="${escapeHtml(facts.site_name)} 홈"><span class="brand-mark">J</span><span class="brand-text">Jauction 지분매입</span></a><nav class="primary-nav" aria-label="주요 메뉴"><a href="/#screening">검토 기준</a><a href="/#services">서비스</a><a href="/#process">검토 흐름</a><a href="/blog/">블로그</a><a href="/faq/">FAQ</a></nav><div class="header-actions"><a class="header-call" href="tel:${facts.phone}" aria-label="전화 상담 ${facts.phone}"><i data-lucide="phone"></i><span>${facts.phone}</span></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="메뉴 열기"><i data-lucide="menu"></i></button></div></header><nav id="mobile-nav" class="mobile-nav" aria-label="모바일 메뉴" hidden><a href="/#screening">검토 기준</a><a href="/#services">서비스</a><a href="/#process">검토 흐름</a><a href="/blog/">블로그</a><a href="/faq/">FAQ</a><a class="mobile-nav-cta" href="/#consult">무료 1차 검토 접수</a></nav>`;
 }
 function siteFooter() {
   return `<footer class="site-footer"><div><strong>${escapeHtml(facts.site_name)}</strong><p>공유물 지분 매입 가능성 검토와 상담 접수를 위한 정적 랜딩 사이트입니다. 구체적인 법률·세무 판단은 사건 자료 확인 후 별도 전문가 검토가 필요할 수 있습니다.</p></div><nav class="footer-links" aria-label="하단 메뉴"><a href="/privacy/">개인정보 처리방침</a><a href="/faq/">FAQ</a><a href="tel:${facts.phone}">${facts.phone}</a></nav></footer>`;
 }
 function mobileCta() {
-  return `<div class="mobile-cta" aria-label="빠른 상담"><a href="/#consult"><i data-lucide="mail"></i><span>메일</span></a><a href="/#consult"><i data-lucide="clipboard-check"></i><span>접수</span></a></div>`;
+  return `<div class="mobile-cta" aria-label="빠른 상담"><a href="tel:${facts.phone}" aria-label="전화 상담 ${facts.phone}"><i data-lucide="phone"></i><span>${facts.phone}</span></a><a href="/#consult"><i data-lucide="clipboard-check"></i><span>무료 접수</span></a></div>`;
 }
 function renderFeaturedBlogCard(post) {
   return `<article class="blog-featured-card">
@@ -764,12 +785,19 @@ function updateBlogCategoryPages(posts) {
 }
 function updateFeed(posts) {
   const sortedPosts = [...posts].sort((a, b) => new Date(b.publishedAt || b.lastPublished || 0) - new Date(a.publishedAt || a.lastPublished || 0));
-  const items = sortedPosts.slice(0, 100).map((post) => "  <item>\n    <title>" + escapeXml(post.title || post.keyword) + "</title>\n    <link>" + siteBase + "/" + cleanSlug(post.slug) + "/</link>\n    <guid>" + siteBase + "/" + cleanSlug(post.slug) + "/</guid>\n    <pubDate>" + new Date(post.publishedAt || post.lastPublished || new Date().toISOString()).toUTCString() + "</pubDate>\n    <description>" + escapeXml(post.description || post.keyword + " 검토 노트") + "</description>\n  </item>").join("\n");
-  fs.writeFileSync("feed.xml", "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<rss version=\"2.0\">\n<channel>\n  <title>Jauction 지분매입 블로그</title>\n  <link>" + siteBase + "/blog/</link>\n  <description>공유지분 매도와 지분경매 검토 노트 피드</description>\n  <language>ko-KR</language>\n  <lastBuildDate>" + new Date().toUTCString() + "</lastBuildDate>\n" + items + "\n</channel>\n</rss>\n", "utf8");
+  const items = sortedPosts.slice(0, 100).map((post) => {
+    const source = loadBlogSource(post);
+    const link = `${siteBase}/${cleanSlug(post.slug)}/`;
+    const pubDate = new Date(post.publishedAt || post.lastPublished || new Date().toISOString()).toUTCString();
+    const summaryHtml = source?.bluf?.answer ? `<p>${escapeHtml(source.bluf.answer)}</p>` : `<p>${escapeHtml(post.description || "")}</p>`;
+    return `  <item>\n    <title>${escapeXml(post.title || post.keyword)}</title>\n    <link>${link}</link>\n    <guid>${link}</guid>\n    <pubDate>${pubDate}</pubDate>\n    <description>${escapeXml(post.description || post.keyword + " 검토 노트")}</description>\n    <content:encoded><![CDATA[${summaryHtml}]]></content:encoded>\n  </item>`;
+  }).join("\n");
+  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">\n<channel>\n  <title>Jauction 지분매입 블로그</title>\n  <link>${siteBase}/blog/</link>\n  <description>공유지분 매도와 지분경매 검토 노트 피드</description>\n  <language>ko-KR</language>\n  <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>\n${items}\n</channel>\n</rss>\n`;
+  fs.writeFileSync("feed.xml", xml, "utf8");
+  fs.writeFileSync("rss.xml", xml, "utf8");
 }
 function syncSitemapForBlogSurfaces(posts) {
-  const categoryPages = activeBlogCategories(posts).map((category) => ({ slug: "blog/category/" + category.slug }));
-  updateSitemap([{ slug: "blog" }, ...posts, ...categoryPages]);
+  updateSitemap([{ slug: "blog" }, ...posts]);
 }
 function updateBlogLinks(posts) {
   const file = "index.html";

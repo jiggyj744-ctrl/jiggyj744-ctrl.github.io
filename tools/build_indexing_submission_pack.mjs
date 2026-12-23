@@ -25,6 +25,8 @@ const priorityPaths = [
 const endpoints = [
   "/sitemap.xml",
   "/feed.xml",
+  "/rss.xml",
+  "/llms.txt",
   "/robots.txt",
   "/naver1d7f4296c8d516b9f9a69a1b4e6c0904.html",
 ];

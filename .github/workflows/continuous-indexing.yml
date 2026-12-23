@@ -65,7 +65,7 @@ jobs:
       PUBLISH_LIMIT: ${{ github.event.inputs.pages || '1' }}
       FORCE_PUBLISH: ${{ github.event.inputs.force || '0' }}
       PUBLISH_JITTER_MAX_SECONDS: ${{ github.event_name == 'schedule' && '1800' || '0' }}
-      ALLOW_TEMPLATE_ON_PROXY_FAILURE: "1"
+      ALLOW_TEMPLATE_ON_PROXY_FAILURE: "0"
     steps:
       - uses: actions/checkout@v4
         with:

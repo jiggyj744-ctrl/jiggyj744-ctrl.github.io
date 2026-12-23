@@ -10,4 +10,25 @@ Disallow: /workers/
 Disallow: /wordpress/
 Disallow: /README.md
 
+User-agent: Yeti
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
 Sitemap: https://jiggyj744-ctrl.github.io/sitemap.xml

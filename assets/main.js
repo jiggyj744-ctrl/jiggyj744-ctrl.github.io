@@ -6,19 +6,81 @@ window.addEventListener("DOMContentLoaded", () => {
   const submitThrottleMs = 60_000;
   const submitTimeoutMs = 20_000;
 
+  const navToggle = document.querySelector(".nav-toggle");
+  const mobileNavEl = document.querySelector("#mobile-nav");
+  if (navToggle && mobileNavEl) {
+    const closeNav = () => {
+      mobileNavEl.hidden = true;
+      navToggle.setAttribute("aria-expanded", "false");
+      navToggle.setAttribute("aria-label", "메뉴 열기");
+    };
+    navToggle.addEventListener("click", (event) => {
+      event.stopPropagation();
+      const willOpen = mobileNavEl.hidden;
+      mobileNavEl.hidden = !willOpen;
+      navToggle.setAttribute("aria-expanded", willOpen ? "true" : "false");
+      navToggle.setAttribute("aria-label", willOpen ? "메뉴 닫기" : "메뉴 열기");
+    });
+    mobileNavEl.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", closeNav);
+    });
+    document.addEventListener("click", (event) => {
+      if (!mobileNavEl.hidden && !mobileNavEl.contains(event.target) && !navToggle.contains(event.target)) {
+        closeNav();
+      }
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && !mobileNavEl.hidden) closeNav();
+    });
+  }
+
+  const applyConsultType = (typeValue) => {
+    if (!typeValue) return;
+    document.querySelectorAll('[data-lead-form] select[name="type"]').forEach((select) => {
+      const match = Array.from(select.options).find((opt) => opt.value === typeValue || opt.textContent.trim() === typeValue);
+      if (match) select.value = match.value;
+    });
+  };
+
+  const urlParams = new URLSearchParams(window.location.search);
+  let queryType = urlParams.get("type");
+  if (!queryType && window.location.hash.includes("?")) {
+    queryType = new URLSearchParams(window.location.hash.slice(window.location.hash.indexOf("?") + 1)).get("type");
+  }
+  if (queryType) applyConsultType(queryType);
+
   document.querySelectorAll('a[href^="#"], a[href^="/#"]').forEach((anchor) => {
     anchor.addEventListener("click", (event) => {
       const href = anchor.getAttribute("href");
-      const hash = href && href.includes("#") ? href.slice(href.indexOf("#")) : href;
+      const hashIdx = href ? href.indexOf("#") : -1;
+      if (hashIdx === -1) return;
+      const hashWithQuery = href.slice(hashIdx);
+      const qIdx = hashWithQuery.indexOf("?");
+      const hash = qIdx === -1 ? hashWithQuery : hashWithQuery.slice(0, qIdx);
       if (!hash || hash === "#") return;
       const target = document.querySelector(hash);
       if (!target) return;
       event.preventDefault();
+      if (qIdx !== -1) {
+        const params = new URLSearchParams(hashWithQuery.slice(qIdx + 1));
+        const linkType = params.get("type");
+        if (linkType) applyConsultType(linkType);
+      }
+      if (window.history && window.history.replaceState) {
+        window.history.replaceState(null, "", hash);
+      }
       target.scrollIntoView({ behavior: "smooth", block: "start" });
     });
   });
 
   document.querySelectorAll("[data-lead-form]").forEach((form) => {
+    if (!queryType && form.dataset.defaultType) {
+      const select = form.querySelector('select[name="type"]');
+      if (select && !select.value) {
+        const match = Array.from(select.options).find((opt) => opt.value === form.dataset.defaultType || opt.textContent.trim() === form.dataset.defaultType);
+        if (match) select.value = match.value;
+      }
+    }
     const submittedAt = form.querySelector('input[name="submitted_at"]');
     if (submittedAt) {
       submittedAt.value = new Date().toISOString();
