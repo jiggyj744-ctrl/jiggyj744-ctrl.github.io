@@ -6,7 +6,7 @@ on:
     - cron: "5 14 * * *"
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: daily-share-site-operations-report
@@ -33,17 +33,6 @@ jobs:
           node tools/verify_publish_slot_policy.mjs
           node tools/build_autopublish_operations_report.mjs
           node tools/verify_site.mjs
-      - name: Commit operation report
-        run: |
-          if [ -z "$(git status --porcelain)" ]; then
-            echo "No operation report changes"
-            exit 0
-          fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add ops
-          git commit -m "Refresh daily share site operations report"
-          git push origin main
       - name: Upload operation artifacts
         uses: actions/upload-artifact@v4
         with:

@@ -1,38 +1,27 @@
 import fs from "node:fs";
-import { publishSlots, slotForCron } from "./publish_slot_policy.mjs";
+import path from "node:path";
+import { publishSlots } from "./publish_slot_policy.mjs";
 
-const primaryWorkflow = fs.readFileSync(".github/workflows/continuous-indexing.yml", "utf8");
-const fallbackWorkflow = fs.readFileSync(".github/workflows/hosted-template-fallback.yml", "utf8");
-const errors = [];
+const root = process.cwd();
+const primaryWorkflow = fs.readFileSync(path.join(root, ".github", "workflows", "continuous-indexing.yml"), "utf8");
+const fallbackWorkflow = fs.readFileSync(path.join(root, ".github", "workflows", "hosted-template-fallback.yml"), "utf8");
 
 for (const slot of publishSlots) {
   if (!primaryWorkflow.includes(`cron: "${slot.primaryCron}"`)) {
-    errors.push(`primary workflow missing slot ${slot.slot} cron ${slot.primaryCron}`);
-  }
-  if (!fallbackWorkflow.includes(`cron: "${slot.fallbackCron}"`)) {
-    errors.push(`fallback workflow missing slot ${slot.slot} cron ${slot.fallbackCron}`);
-  }
-  if (slot.fallbackKst <= slot.primaryKst) {
-    errors.push(`fallback slot ${slot.slot} must run after primary: ${slot.primaryKst} -> ${slot.fallbackKst}`);
-  }
-  if (slotForCron(slot.primaryCron, "primary")?.slot !== slot.slot) {
-    errors.push(`primary cron lookup failed for slot ${slot.slot}`);
-  }
-  if (slotForCron(slot.fallbackCron, "fallback")?.slot !== slot.slot) {
-    errors.push(`fallback cron lookup failed for slot ${slot.slot}`);
+    throw new Error(`Missing primary workflow cron for slot ${slot.id}: ${slot.primaryCron}`);
   }
 }
 
-if (!primaryWorkflow.includes("node tools/select_publish_slot.mjs --workflow primary")) {
-  errors.push("primary workflow is not using tools/select_publish_slot.mjs");
-}
-if (!fallbackWorkflow.includes("node tools/select_publish_slot.mjs --workflow fallback")) {
-  errors.push("fallback workflow is not using tools/select_publish_slot.mjs");
+if (/\bschedule:\s*/.test(fallbackWorkflow)) {
+  throw new Error("hosted-template-fallback.yml must keep schedule disabled to prevent automated template cloning");
 }
 
-if (errors.length) {
-  console.error(errors.join("\n"));
-  process.exit(1);
+if (!primaryWorkflow.includes('ALLOW_TEMPLATE_ON_PROXY_FAILURE: "0"')) {
+  throw new Error('continuous-indexing.yml must keep ALLOW_TEMPLATE_ON_PROXY_FAILURE: "0"');
 }
 
-console.log(`publish slot policy verified: ${publishSlots.length} slots`);
+if (!fallbackWorkflow.includes('ALLOW_TEMPLATE_ON_PROXY_FAILURE: "0"')) {
+  throw new Error('hosted-template-fallback.yml must keep ALLOW_TEMPLATE_ON_PROXY_FAILURE: "0"');
+}
+
+console.log(`PUBLISH_SLOT_POLICY_OK: ${publishSlots.length} primary slots (fallback schedule disabled)`);

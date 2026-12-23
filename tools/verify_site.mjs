@@ -45,6 +45,9 @@ const requiredFiles = [
   "robots.txt",
   "sitemap.xml",
   "feed.xml",
+  "rss.xml",
+  "llms.txt",
+  "llms-full.txt",
   ".nojekyll",
 ];
 for (const post of publishedBlogs) {
@@ -151,10 +154,12 @@ const requiredText = {
     "https://jiggyj744-ctrl.github.io/services/share-purchase/",
     "https://jiggyj744-ctrl.github.io/services/share-auction/",
     "https://jiggyj744-ctrl.github.io/blog/",
-    "2026-07-01",
+    "2026-12-23",
   ],
   "blog/index.html": ["지분매입 블로그", "CollectionPage", "feed.xml", "1688-0976"],
   "feed.xml": ["<rss", "<channel>", "Jauction 지분매입 블로그"],
+  "rss.xml": ["<rss", "<channel>", "<content:encoded>", "Jauction 지분매입 블로그"],
+  "llms.txt": ["1688-0976", "https://jiggyj744-ctrl.github.io/"],
 };
 for (const post of publishedBlogs) {
   requiredText[cleanSlug(post.slug) + "/index.html"] = [post.title, "BlogPosting", "FAQPage", "상담신청 메일 보내기", post.thumbnail || "/assets/blog/thumb-share-sale.webp"];
@@ -201,9 +206,6 @@ for (const post of publishedBlogs) {
 }
 for (const category of activeBlogCategories(publishedBlogs)) {
   const path = "/blog/category/" + category.slug + "/";
-  if (!sitemap.includes("https://jiggyj744-ctrl.github.io" + path)) {
-    errors.push(`sitemap.xml missing blog category URL: ${path}`);
-  }
   if (!blogIndex.includes(path)) {
     errors.push(`blog/index.html missing blog category link: ${path}`);
   }

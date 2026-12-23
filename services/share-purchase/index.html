@@ -17,10 +17,13 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#173b35">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/rss+xml" title="Jauction 지분매입 상담센터 RSS" href="https://jiggyj744-ctrl.github.io/rss.xml">
   <link rel="preload" as="image" href="/assets/hero-consultation.png">
   <link rel="stylesheet" href="/assets/styles.css?v=20260702-1">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Jauction 지분매입 상담센터","url":"https://jiggyj744-ctrl.github.io","telephone":"1688-0976","areaServed":"KR","serviceType":["공유물 지분 매입 상담","지분경매 검토","상속 지분 정리","토지 지분 매입 검토"],"image":"https://jiggyj744-ctrl.github.io/assets/hero-consultation.png"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://jiggyj744-ctrl.github.io/#organization","name":"Jauction 지분매입 상담센터","url":"https://jiggyj744-ctrl.github.io","telephone":"1688-0976","logo":"https://jiggyj744-ctrl.github.io/favicon.svg"},{"@type":"ProfessionalService","@id":"https://jiggyj744-ctrl.github.io/#service","name":"Jauction 지분매입 상담센터","url":"https://jiggyj744-ctrl.github.io","telephone":"1688-0976","areaServed":"KR","serviceType":["공유물 지분 매입 상담","지분경매 검토","상속 지분 정리","토지 지분 매입 검토"],"image":"https://jiggyj744-ctrl.github.io/assets/hero-consultation.png","parentOrganization":{"@id":"https://jiggyj744-ctrl.github.io/#organization"}},{"@type":"WebSite","@id":"https://jiggyj744-ctrl.github.io/#website","name":"Jauction 지분매입 상담센터","url":"https://jiggyj744-ctrl.github.io","inLanguage":"ko-KR","publisher":{"@id":"https://jiggyj744-ctrl.github.io/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://jiggyj744-ctrl.github.io/"},{"@type":"ListItem","position":2,"name":"서비스","item":"https://jiggyj744-ctrl.github.io/#services"},{"@type":"ListItem","position":3,"name":"공유물 지분 매입","item":"https://jiggyj744-ctrl.github.io/services/share-purchase/"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"공유물 지분 매입","provider":{"@type":"ProfessionalService","name":"Jauction 지분매입 상담센터","url":"https://jiggyj744-ctrl.github.io"},"areaServed":"KR","url":"https://jiggyj744-ctrl.github.io/services/share-purchase/","description":"아파트, 토지, 상가, 건물 등 공동명의 부동산 지분을 등기와 점유 상태 기준으로 검토해 매입 가능성과 보류 사유를 안내합니다."}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"다른 공유자 동의를 받지 못했는데 제 지분만 팔 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"일반 공유부동산이라면 민법 제263조상 타 공유자 동의 없이 본인 지분만의 매매와 등기 이전이 가능합니다."}},{"@type":"Question","name":"등기부등본이 없어도 주소만으로 접수가 되나요?","acceptedAnswer":{"@type":"Answer","text":"네. 정확한 지번 또는 아파트 동·호수만 남겨 주시면 공개 등기부와 대장을 대조해 1차 검토를 진행합니다."}},{"@type":"Question","name":"집에 다른 공유자가 살고 있어서 내부를 보여주기 어렵습니다.","acceptedAnswer":{"@type":"Answer","text":"초기 검토 단계에서는 현장 방문이나 타 공유자 연락 없이 공적장부 및 전달해 주신 메모 기준으로 판단합니다."}},{"@type":"Question","name":"본인 지분에만 근저당이 걸려 있어도 검토가 되나요?","acceptedAnswer":{"@type":"Answer","text":"네. 채권최고액과 잔여 원금 수준을 확인해 매매 대금 범위에서 상환 말소가 가능한지 함께 봅니다."}}]}</script>
   <!-- search-verification:start -->
   <meta name="naver-site-verification" content="3bf2b707098dc68bbe5e8db7aad10955cad77bc0">
   <!-- search-verification:end -->
@@ -36,18 +39,39 @@
       <a href="/#screening">검토 기준</a>
       <a href="/#services">서비스</a>
       <a href="/#process">검토 흐름</a>
+      <a href="/blog/">블로그</a>
       <a href="/faq/">FAQ</a>
     </nav>
-    <a class="header-call" href="tel:1688-0976"><i data-lucide="phone"></i><span>1688-0976</span></a>
+    <div class="header-actions">
+      <a class="header-call" href="tel:1688-0976" aria-label="전화 상담 1688-0976"><i data-lucide="phone"></i><span>1688-0976</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="메뉴 열기">
+        <i data-lucide="menu"></i>
+      </button>
+    </div>
   </header>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="모바일 메뉴" hidden>
+    <a href="/#screening">검토 기준</a>
+    <a href="/#services">서비스</a>
+    <a href="/#process">검토 흐름</a>
+    <a href="/blog/">블로그</a>
+    <a href="/faq/">FAQ</a>
+    <a class="mobile-nav-cta" href="/#consult">무료 1차 검토 접수</a>
+  </nav>
   <main id="main">
     <section class="sub-hero">
       <div>
+        <nav class="breadcrumb" aria-label="현재 위치">
+          <a href="/">홈</a><span aria-hidden="true">/</span><a href="/#services">서비스</a><span aria-hidden="true">/</span><span>공유물 지분 매입</span>
+        </nav>
         <p class="eyebrow">공유물 지분 매입</p>
         <h1>공유물 지분을 팔고 싶다면 매입 가능성부터 확인하세요</h1>
         <p class="lead">아파트, 토지, 상가, 건물 등 공동명의 부동산 지분을 등기와 점유 상태 기준으로 검토해 매입 가능성과 보류 사유를 안내합니다.</p>
+        <div class="bluf-box">
+          <strong>핵심 요약</strong>
+          <p>민법 제263조에 따라 일반 공유지분은 타 공유자 동의 없이 본인 몫만 단독 매도할 수 있습니다. 주소만 남겨 주시면 등기부 지분율, 권리 제한, 점유 현황을 대조해 매입 가능 여부를 1차 회신합니다.</p>
+        </div>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="/#consult"><i data-lucide="file-search"></i><span>검토 요청하기</span></a>
+          <a class="btn btn-primary" href="#consult"><i data-lucide="file-search"></i><span>이 유형 바로 접수하기</span></a>
           <a class="btn btn-secondary" href="tel:1688-0976"><i data-lucide="phone"></i><span>1688-0976</span></a>
         </div>
       </div>
@@ -57,25 +81,40 @@
         <p class="eyebrow">검토 포인트</p>
         <h2>공유물 지분 매입에서 먼저 확인하는 것</h2>
       </div>
-      <div class="metric-grid"><article><strong>01</strong><h3>등기부 지분율과 공유자 구조 확인</h3><p>자료가 부족해도 주소나 사건번호부터 접수하면 필요한 추가 자료를 안내합니다.</p></article><article><strong>02</strong><h3>점유, 임대차, 권리관계 검토</h3><p>자료가 부족해도 주소나 사건번호부터 접수하면 필요한 추가 자료를 안내합니다.</p></article><article><strong>03</strong><h3>매입 가능 범위와 보류 사유 안내</h3><p>자료가 부족해도 주소나 사건번호부터 접수하면 필요한 추가 자료를 안내합니다.</p></article></div>
+      <div class="metric-grid"><article><strong>01</strong><h3>등기부 지분율과 공유자 구조 확인</h3><p>갑구 유효 순위번호를 대조해 실제 보유 지분 분수와 합유·총유 여부를 1차로 가려냅니다.</p></article><article><strong>02</strong><h3>점유, 임대차, 권리관계 검토</h3><p>공유자 자가 거주, 제3자 임차, 전입세대 내역과 본인 지분 근저당·압류 규모를 확인합니다.</p></article><article><strong>03</strong><h3>매입 가능 범위와 보류 사유 안내</h3><p>단독 처분 가능 여부가 확인되면 매입 조건과 잔존 채무 정리 방향을 분리해 안내합니다.</p></article></div>
+      
+    <div class="geo-table-wrap">
+      <table class="geo-table">
+        <caption>공유물 지분 매입 1차 확인 기준</caption>
+        <thead><tr><th scope="col">확인 영역</th><th scope="col">주요 점검 항목</th><th scope="col">보류·주의 기준</th></tr></thead>
+        <tbody><tr><td>소유 구조</td><td>일반 공유 vs 합유·총유·신탁</td><td>합유·총유는 단독 지분 매도 불가</td></tr><tr><td>지분 채무</td><td>근저당, 세금 압류, 가압류 금액</td><td>매매 가능 범위 초과 시 협의 필요</td></tr><tr><td>점유 현황</td><td>실거주 공유자, 세입자, 공실 여부</td><td>대항력 임차인·무단점유 별도 확인</td></tr></tbody>
+      </table>
+    </div>
     </section>
     <section class="band split-band">
       <div class="split-copy">
         <div>
-          <p class="eyebrow">검토 결과</p>
-          <h2>무조건 매입보다 가능·보류·추가확인으로 나눠 판단합니다</h2>
+          <p class="eyebrow">단독 지분 처분 원칙</p>
+          <h2>타 공유자 동의 없이도 본인 지분 매도 검토가 가능합니다</h2>
         </div>
-        <p>공유지분은 일반 매매보다 권리관계와 자료 확인이 중요합니다. 1차 검토에서는 매입 가능성, 보류 사유, 추가 자료 필요 여부를 분리해 안내합니다.</p>
+        <p>공유물 전체 매각은 전원 동의가 필요하지만 본인 지분만의 매매계약은 단독 권리입니다. 상담 단계에서는 다른 공유자에게 연락하지 않고 공적장부 기준으로만 검토합니다.</p>
       </div>
     </section>
-    <section class="band form-band">
+    <section class="band faq-band">
+      <div class="section-head">
+        <p class="eyebrow">자주 묻는 질문</p>
+        <h2>공유물 지분 매입 핵심 FAQ</h2>
+      </div>
+      <div class="faq-list"><details><summary>다른 공유자 동의를 받지 못했는데 제 지분만 팔 수 있나요?</summary><p>일반 공유부동산이라면 민법 제263조상 타 공유자 동의 없이 본인 지분만의 매매와 등기 이전이 가능합니다.</p></details><details><summary>등기부등본이 없어도 주소만으로 접수가 되나요?</summary><p>네. 정확한 지번 또는 아파트 동·호수만 남겨 주시면 공개 등기부와 대장을 대조해 1차 검토를 진행합니다.</p></details><details><summary>집에 다른 공유자가 살고 있어서 내부를 보여주기 어렵습니다.</summary><p>초기 검토 단계에서는 현장 방문이나 타 공유자 연락 없이 공적장부 및 전달해 주신 메모 기준으로 판단합니다.</p></details><details><summary>본인 지분에만 근저당이 걸려 있어도 검토가 되나요?</summary><p>네. 채권최고액과 잔여 원금 수준을 확인해 매매 대금 범위에서 상환 말소가 가능한지 함께 봅니다.</p></details></div>
+    </section>
+    <section class="band form-band" id="consult">
       <div class="consult-layout">
         <div class="consult-copy">
           <p class="eyebrow">빠른 접수</p>
           <h2>공유물 지분 매입 자료를 남겨주세요</h2>
           <p>주소, 사건번호, 지분율, 공유자 수, 현재 상태를 남기면 검토 순서를 잡을 수 있습니다.</p>
         </div>
-        <form class="lead-form" data-lead-form data-endpoint="https://jauction-lead-api.jiggyj.workers.dev/lead" novalidate>
+        <form class="lead-form" data-lead-form data-endpoint="https://jauction-lead-api.jiggyj.workers.dev/lead" data-default-type="공유물 지분 매도" novalidate>
           <input type="text" name="company_website" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
           <input type="hidden" name="submitted_at" value="">
           <label>이름<input name="name" autocomplete="name" required></label>
@@ -84,12 +123,7 @@
           <label>상담 유형
             <select name="type" required>
               <option value="">선택</option>
-              <option>공유물 지분 매도</option>
-              <option>지분경매 사건 검토</option>
-              <option>상속 지분 정리</option>
-              <option>토지 지분</option>
-              <option>상가·건물 지분</option>
-              <option>공유자 갈등</option>
+              <option selected>공유물 지분 매도</option><option>지분경매 사건 검토</option><option>상속 지분 정리</option><option>토지 지분</option><option>상가·건물 지분</option><option>공유자 갈등</option>
             </select>
           </label>
           <label>주소 또는 사건번호<input name="case_or_address" placeholder="예: 서울 ○○구 / 2026타경0000" required></label>
@@ -127,8 +161,8 @@
     </nav>
   </footer>
   <div class="mobile-cta" aria-label="빠른 상담">
-    <a href="/#consult"><i data-lucide="mail"></i><span>메일</span></a>
-    <a href="/#consult"><i data-lucide="clipboard-check"></i><span>접수</span></a>
+    <a href="tel:1688-0976" aria-label="전화 상담 1688-0976"><i data-lucide="phone"></i><span>1688-0976</span></a>
+    <a href="/#consult"><i data-lucide="clipboard-check"></i><span>무료 접수</span></a>
   </div>
   <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
   <script src="/assets/main.js?v=20260702-1" defer></script>

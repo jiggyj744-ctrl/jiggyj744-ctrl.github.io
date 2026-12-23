@@ -2,770 +2,230 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://jiggyj744-ctrl.github.io/</loc>
-    <lastmod>2026-07-01</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://jiggyj744-ctrl.github.io/areas/busan-share-purchase/</loc>
-    <lastmod>2026-07-01</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://jiggyj744-ctrl.github.io/areas/gyeonggi-share-purchase/</loc>
-    <lastmod>2026-07-01</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://jiggyj744-ctrl.github.io/areas/incheon-share-purchase/</loc>
-    <lastmod>2026-07-01</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://jiggyj744-ctrl.github.io/areas/seoul-share-purchase/</loc>
-    <lastmod>2026-07-01</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://jiggyj744-ctrl.github.io/blog/</loc>
-    <lastmod>2026-07-01</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/auction-case-number-share-review/</loc>
-    <lastmod>2026-07-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/inherited-share-sale-records/</loc>
-    <lastmod>2026-07-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/faq/</loc>
-    <lastmod>2026-07-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/guide/auction-case-number-review/</loc>
-    <lastmod>2026-07-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/guide/commercial-share-acquisition/</loc>
-    <lastmod>2026-07-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/guide/inherited-share-sale/</loc>
-    <lastmod>2026-07-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/guide/land-share-acquisition/</loc>
-    <lastmod>2026-07-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/guide/partition-claim-share-sale/</loc>
-    <lastmod>2026-07-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/guide/preemption-right/</loc>
-    <lastmod>2026-07-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/guide/sell-co-owned-share/</loc>
-    <lastmod>2026-07-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/guide/unreachable-co-owner-share/</loc>
-    <lastmod>2026-07-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/privacy/</loc>
-    <lastmod>2026-07-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/services/co-ownership-dispute/</loc>
-    <lastmod>2026-07-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/services/commercial-share/</loc>
-    <lastmod>2026-07-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/services/inherited-share/</loc>
-    <lastmod>2026-07-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/services/land-share/</loc>
-    <lastmod>2026-07-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/services/share-auction/</loc>
-    <lastmod>2026-07-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/services/share-purchase/</loc>
-    <lastmod>2026-07-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/sell-co-owned-share-checklist/</loc>
-    <lastmod>2026-07-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/category/share-sale/</loc>
-    <lastmod>2026-07-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/category/share-auction/</loc>
-    <lastmod>2026-07-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/category/inherited-share/</loc>
-    <lastmod>2026-07-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/unreachable-co-owner-share-options/</loc>
-    <lastmod>2026-07-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/category/co-owner-issue/</loc>
-    <lastmod>2026-07-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://jiggyj744-ctrl.github.io/blog/address-only-share-consultation/</loc>
-    <lastmod>2026-07-04</lastmod>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jiggyj744-ctrl.github.io/blog/auction-case-number-share-review/</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://jiggyj744-ctrl.github.io/blog/case-number-only-share-consultation/</loc>
-    <lastmod>2026-07-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/co-owned-apartment-share-sale-documents/</loc>
-    <lastmod>2026-07-06</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/co-owned-land-share-sale-documents/</loc>
-    <lastmod>2026-07-06</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/category/land-share/</loc>
-    <lastmod>2026-07-06</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/co-owner-dispute-share-sale/</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/co-owner-refuses-sale-share-review/</loc>
-    <lastmod>2026-07-09</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://jiggyj744-ctrl.github.io/blog/commercial-share-tenant-review/</loc>
-    <lastmod>2026-07-11</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/category/commercial-share/</loc>
-    <lastmod>2026-07-11</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/gyeonggi-share-purchase-documents/</loc>
-    <lastmod>2026-07-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/inherited-apartment-share-sale/</loc>
-    <lastmod>2026-07-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/land-share-acquisition-review/</loc>
-    <lastmod>2026-07-14</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/one-half-share-sale-review/</loc>
-    <lastmod>2026-07-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/partition-claim-share-sale-guide/</loc>
-    <lastmod>2026-07-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/preemption-right-share-auction/</loc>
-    <lastmod>2026-07-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/register-share-ratio-check/</loc>
-    <lastmod>2026-07-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/seoul-share-purchase-documents/</loc>
-    <lastmod>2026-07-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/siblings-inherited-share-sale/</loc>
-    <lastmod>2026-07-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/small-share-sale-review/</loc>
-    <lastmod>2026-07-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/tenant-occupied-commercial-share/</loc>
-    <lastmod>2026-07-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/busan-share-purchase-documents/</loc>
-    <lastmod>2026-07-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/commercial-building-share-sale-review/</loc>
-    <lastmod>2026-07-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/detached-house-share-sale-review/</loc>
-    <lastmod>2026-09-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/farmland-share-sale-review/</loc>
-    <lastmod>2026-09-27</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://jiggyj744-ctrl.github.io/blog/forest-land-share-sale-review/</loc>
-    <lastmod>2026-09-28</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/incheon-share-purchase-documents/</loc>
-    <lastmod>2026-09-29</lastmod>
+    <loc>https://jiggyj744-ctrl.github.io/blog/inherited-share-sale-records/</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/joint-name-property-share-review/</loc>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/occupied-co-owned-share-sale/</loc>
-    <lastmod>2026-10-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/one-eighth-share-sale-review/</loc>
-    <lastmod>2026-10-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/parents-property-inherited-share-sale/</loc>
-    <lastmod>2026-10-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/partition-claim-notice-share-sale/</loc>
-    <lastmod>2026-10-06</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/sale-statement-share-check/</loc>
-    <lastmod>2026-10-06</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/share-auction-case-documents/</loc>
-    <lastmod>2026-10-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/share-ratio-review-difference/</loc>
-    <lastmod>2026-10-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/unknown-share-ratio-consultation/</loc>
-    <lastmod>2026-10-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/vacant-land-share-review/</loc>
-    <lastmod>2026-10-11</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/villa-share-sale-review/</loc>
-    <lastmod>2026-10-11</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/bucheon-share-purchase-documents/</loc>
-    <lastmod>2026-10-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/daegu-share-purchase-documents/</loc>
-    <lastmod>2026-10-14</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/daejeon-share-purchase-documents/</loc>
-    <lastmod>2026-10-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/goyang-share-purchase-documents/</loc>
-    <lastmod>2026-10-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/gwangju-share-purchase-documents/</loc>
-    <lastmod>2026-10-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/hwaseong-share-purchase-documents/</loc>
-    <lastmod>2026-10-17</lastmod>
+    <loc>https://jiggyj744-ctrl.github.io/blog/land-share-acquisition-review/</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://jiggyj744-ctrl.github.io/blog/landlocked-share-sale-review/</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/officetel-share-sale-review/</loc>
-    <lastmod>2026-10-20</lastmod>
+    <loc>https://jiggyj744-ctrl.github.io/blog/partition-claim-share-sale-guide/</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/road-share-sale-review/</loc>
-    <lastmod>2026-10-21</lastmod>
+    <loc>https://jiggyj744-ctrl.github.io/blog/preemption-right-share-auction/</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/seongnam-share-purchase-documents/</loc>
-    <lastmod>2026-10-22</lastmod>
+    <loc>https://jiggyj744-ctrl.github.io/blog/register-share-ratio-check/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jiggyj744-ctrl.github.io/blog/sale-statement-share-check/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jiggyj744-ctrl.github.io/blog/sell-co-owned-share-checklist/</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://jiggyj744-ctrl.github.io/blog/share-auction-after-award-review/</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/suwon-share-purchase-documents/</loc>
-    <lastmod>2026-10-25</lastmod>
+    <loc>https://jiggyj744-ctrl.github.io/blog/siblings-inherited-share-sale/</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/ulsan-share-purchase-documents/</loc>
-    <lastmod>2026-10-26</lastmod>
+    <loc>https://jiggyj744-ctrl.github.io/blog/unreachable-co-owner-share-options/</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/yongin-share-purchase-documents/</loc>
-    <lastmod>2026-10-27</lastmod>
+    <loc>https://jiggyj744-ctrl.github.io/faq/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://jiggyj744-ctrl.github.io/guide/auction-case-number-review/</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/cheonan-share-purchase-documents/</loc>
-    <lastmod>2026-10-27</lastmod>
+    <loc>https://jiggyj744-ctrl.github.io/guide/commercial-share-acquisition/</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/cheongju-share-purchase-documents/</loc>
-    <lastmod>2026-10-29</lastmod>
+    <loc>https://jiggyj744-ctrl.github.io/guide/inherited-share-sale/</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/gimpo-share-purchase-documents/</loc>
-    <lastmod>2026-10-30</lastmod>
+    <loc>https://jiggyj744-ctrl.github.io/guide/land-share-acquisition/</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/jeju-share-purchase-documents/</loc>
-    <lastmod>2026-10-31</lastmod>
+    <loc>https://jiggyj744-ctrl.github.io/guide/partition-claim-share-sale/</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/namyangju-share-purchase-documents/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <loc>https://jiggyj744-ctrl.github.io/guide/preemption-right/</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/busan-auction-case-review/</loc>
-    <lastmod>2026-11-02</lastmod>
+    <loc>https://jiggyj744-ctrl.github.io/guide/sell-co-owned-share/</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/busan-inherited-share-review/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <loc>https://jiggyj744-ctrl.github.io/guide/unreachable-co-owner-share/</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/busan-share-sale-consultation/</loc>
-    <lastmod>2026-11-06</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://jiggyj744-ctrl.github.io/privacy/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/daegu-auction-case-review/</loc>
-    <lastmod>2026-11-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://jiggyj744-ctrl.github.io/services/co-ownership-dispute/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/daegu-inherited-share-review/</loc>
-    <lastmod>2026-11-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://jiggyj744-ctrl.github.io/services/commercial-share/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/daegu-share-sale-consultation/</loc>
-    <lastmod>2026-11-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://jiggyj744-ctrl.github.io/services/inherited-share/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/daejeon-auction-case-review/</loc>
-    <lastmod>2026-11-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://jiggyj744-ctrl.github.io/services/land-share/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/daejeon-inherited-share-review/</loc>
-    <lastmod>2026-11-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://jiggyj744-ctrl.github.io/services/share-auction/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/daejeon-share-sale-consultation/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/gwangju-auction-case-review/</loc>
-    <lastmod>2026-11-14</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/gwangju-inherited-share-review/</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/gwangju-share-sale-consultation/</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/gyeonggi-auction-case-review/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/gyeonggi-inherited-share-review/</loc>
-    <lastmod>2026-11-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/gyeonggi-share-sale-consultation/</loc>
-    <lastmod>2026-11-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/incheon-auction-case-review/</loc>
-    <lastmod>2026-11-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/incheon-inherited-share-review/</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/incheon-share-sale-consultation/</loc>
-    <lastmod>2026-11-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/seoul-auction-case-review/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/seoul-inherited-share-review/</loc>
-    <lastmod>2026-11-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/seoul-share-sale-consultation/</loc>
-    <lastmod>2026-11-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/busan-apartment-share-review/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/busan-co-owner-issue-review/</loc>
-    <lastmod>2026-11-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/seongnam-auction-case-review/</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/seongnam-inherited-share-review/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/seongnam-share-sale-consultation/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/suwon-auction-case-review/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/suwon-inherited-share-review/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/suwon-share-sale-consultation/</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/ulsan-auction-case-review/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/ulsan-inherited-share-review/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/ulsan-share-sale-consultation/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/yongin-auction-case-review/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/yongin-inherited-share-review/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/yongin-share-sale-consultation/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/busan-land-share-review/</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/daegu-apartment-share-review/</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/daegu-co-owner-issue-review/</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/daegu-land-share-review/</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/daejeon-apartment-share-review/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/daejeon-co-owner-issue-review/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jiggyj744-ctrl.github.io/blog/daejeon-land-share-review/</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://jiggyj744-ctrl.github.io/services/share-purchase/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>
