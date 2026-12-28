@@ -327,6 +327,7 @@ function footer() {
     <div>
       <strong>${brand}</strong>
       <p>공유물 지분 매입 가능성 검토와 상담 접수를 위한 정적 랜딩 사이트입니다. 구체적인 법률·세무 판단은 사건 자료 확인 후 별도 전문가 검토가 필요할 수 있습니다.</p>
+      <p class="corp-meta">주식회사 제이옥션 | 대표 주현경 | 사업자등록번호 141-81-33247 | 본점 서울 강남구 논현로 715 5층</p>
     </div>
     <nav class="footer-links" aria-label="하단 메뉴">
       <a href="/privacy/">개인정보 처리방침</a>
@@ -344,9 +345,18 @@ function baseGraphSchema() {
         "@type": "Organization",
         "@id": `${siteUrl}/#organization`,
         name: brand,
+        legalName: "주식회사 제이옥션",
+        taxID: "141-81-33247",
         url: siteUrl,
         telephone: phone,
         logo: `${siteUrl}/favicon.svg`,
+        address: {
+          "@type": "PostalAddress",
+          streetAddress: "논현로 715 5층",
+          addressLocality: "강남구",
+          addressRegion: "서울특별시",
+          addressCountry: "KR",
+        },
       },
       {
         "@type": "ProfessionalService",
