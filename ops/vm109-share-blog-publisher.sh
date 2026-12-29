@@ -131,7 +131,9 @@ const nextItems = (backlog.posts || [])
   .slice(0, limit);
 const ready = nextItems.length > 0 && nextItems.every((item) => {
   const clean = String(item.slug || "").replace(/^\/+|\/+$/g, "");
-  const srcPath = path.join("content", "blog-posts", clean.replaceAll("/", "__") + ".json");
+  const fileName = clean.replaceAll("/", "__") + ".json";
+  const queuePath = path.join("content", "blog-queue", fileName);
+  const srcPath = fs.existsSync(queuePath) ? queuePath : path.join("content", "blog-posts", fileName);
   if (!fs.existsSync(srcPath)) return false;
   try {
     const src = JSON.parse(fs.readFileSync(srcPath, "utf8"));
