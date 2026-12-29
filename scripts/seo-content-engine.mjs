@@ -304,6 +304,10 @@ async function publishBlogPost(item) {
   return post;
 }
 async function generateBlogContent(item, options = {}) {
+  const preauthored = loadBlogSource(item);
+  if (preauthored && Array.isArray(preauthored.sections) && preauthored.sections.length >= 5) {
+    return preauthored;
+  }
   if (generationMode === "template") return fallbackBlogContent(item, "template-cost-safe");
   if (process.env.LLM_PROXY_BASE_URL) return generateBlogViaProxy(item, options);
   return fallbackBlogContent(item, "template-direct-disabled");
