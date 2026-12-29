@@ -53,15 +53,15 @@ jobs:
   publish:
     needs: select
     if: needs.select.outputs.should_publish == '1'
-    runs-on: [self-hosted, vm109]
+    runs-on: ubuntu-latest
     timeout-minutes: 30
     env:
       SITE_BASE: https://jiggyj744-ctrl.github.io
       GENERATION_MODE: proxy
       PUBLISH_SCOPE: blog
-      LLM_PROXY_BASE_URL: ${{ github.event.inputs.proxy_base_url || vars.LLM_PROXY_BASE_URL || 'http://127.0.0.1:8302/v1' }}
-      LLM_PROXY_API_KEY: ${{ secrets.LLM_PROXY_API_KEY }}
-      LLM_PROXY_MODEL: ${{ vars.LLM_PROXY_MODEL || 'gemini-pro' }}
+      LLM_PROXY_BASE_URL: ${{ github.event.inputs.proxy_base_url || vars.LLM_PROXY_BASE_URL || 'https://api.deepseek.com/v1' }}
+      LLM_PROXY_API_KEY: ${{ secrets.LLM_PROXY_API_KEY || secrets.DEEPSEEK_API_KEY }}
+      LLM_PROXY_MODEL: ${{ vars.LLM_PROXY_MODEL || vars.DEEPSEEK_MODEL || 'deepseek-chat' }}
       PUBLISH_LIMIT: ${{ github.event.inputs.pages || '1' }}
       FORCE_PUBLISH: ${{ github.event.inputs.force || '0' }}
       PUBLISH_JITTER_MAX_SECONDS: ${{ github.event_name == 'schedule' && '1800' || '0' }}

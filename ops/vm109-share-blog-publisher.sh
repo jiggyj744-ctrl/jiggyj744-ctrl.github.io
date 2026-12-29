@@ -138,10 +138,14 @@ const headers = {
   "Content-Type": "application/json",
   "Authorization": "Bearer " + process.env.LLM_PROXY_API_KEY
 };
-const health = await fetch(healthBase + "/health", { headers });
-if (!health.ok) {
-  console.error("Gemini proxy health failed: " + health.status + " " + await health.text());
-  process.exit(1);
+if (/^https?:\/\/(127\.0\.0\.1|localhost)(:\d+)?(\/|$)/i.test(healthBase)) {
+  const health = await fetch(healthBase + "/health", { headers });
+  if (!health.ok) {
+    console.error("Gemini proxy health failed: " + health.status + " " + await health.text());
+    process.exit(1);
+  }
+} else {
+  console.log("Skipping /health probe for remote OpenAI-compatible endpoint: " + baseUrl);
 }
 const completion = await fetch(baseUrl + "/chat/completions", {
   method: "POST",
