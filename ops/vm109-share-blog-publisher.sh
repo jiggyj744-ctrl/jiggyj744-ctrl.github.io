@@ -118,37 +118,7 @@ if [[ "$PUBLISH_JITTER_MAX_SECONDS" =~ ^[0-9]+$ ]] && [ "$PUBLISH_JITTER_MAX_SEC
   sleep "$jitter"
 fi
 
-HAS_PREAUTHORED_SOURCE="0"
-if [ "$PUBLISH_SCOPE" = "blog" ]; then
-  HAS_PREAUTHORED_SOURCE="$(node --input-type=module -e '
-import fs from "node:fs";
-import path from "node:path";
-const limit = Math.max(1, Number(process.env.PUBLISH_LIMIT || 1));
-const backlog = JSON.parse(fs.readFileSync("content/blog-backlog.json", "utf8"));
-const nextItems = (backlog.posts || [])
-  .filter((item) => ["queued", "improve"].includes(item.status))
-  .sort((a, b) => (a.priority ?? 99) - (b.priority ?? 99) || String(a.slug).localeCompare(String(b.slug)))
-  .slice(0, limit);
-const ready = nextItems.length > 0 && nextItems.every((item) => {
-  const clean = String(item.slug || "").replace(/^\/+|\/+$/g, "");
-  const fileName = clean.replaceAll("/", "__") + ".json";
-  const queuePath = path.join("content", "blog-queue", fileName);
-  const srcPath = fs.existsSync(queuePath) ? queuePath : path.join("content", "blog-posts", fileName);
-  if (!fs.existsSync(srcPath)) return false;
-  try {
-    const src = JSON.parse(fs.readFileSync(srcPath, "utf8"));
-    return Array.isArray(src.sections) && src.sections.length >= 5 && Array.isArray(src.faqs) && src.faqs.length >= 4;
-  } catch {
-    return false;
-  }
-});
-console.log(ready ? "1" : "0");
-')"
-fi
-
-if [ "$HAS_PREAUTHORED_SOURCE" = "1" ]; then
-  echo "pre-authored verified blog source ready; skipping external LLM API probe"
-elif [ "$GENERATION_MODE" != "template" ]; then
+if [ "$GENERATION_MODE" != "template" ]; then
   if [ -z "$LLM_PROXY_API_KEY" ]; then
     if [ "$ALLOW_TEMPLATE_ON_PROXY_FAILURE" = "1" ]; then
       echo "LLM_PROXY_API_KEY is missing; falling back to template generation"
@@ -160,7 +130,7 @@ elif [ "$GENERATION_MODE" != "template" ]; then
   fi
 fi
 
-if [ "$HAS_PREAUTHORED_SOURCE" != "1" ] && [ "$GENERATION_MODE" != "template" ]; then
+if [ "$GENERATION_MODE" != "template" ]; then
   if ! node --input-type=module <<'NODE'
 const baseUrl = process.env.LLM_PROXY_BASE_URL.replace(/\/$/, "");
 const healthBase = baseUrl.replace(/\/v1$/, "");
@@ -168,14 +138,10 @@ const headers = {
   "Content-Type": "application/json",
   "Authorization": "Bearer " + process.env.LLM_PROXY_API_KEY
 };
-if (/^https?:\/\/(127\.0\.0\.1|localhost)(:\d+)?(\/|$)/i.test(healthBase)) {
-  const health = await fetch(healthBase + "/health", { headers });
-  if (!health.ok) {
-    console.error("Gemini proxy health failed: " + health.status + " " + await health.text());
-    process.exit(1);
-  }
-} else {
-  console.log("Skipping /health probe for remote OpenAI-compatible endpoint: " + baseUrl);
+const health = await fetch(healthBase + "/health", { headers });
+if (!health.ok) {
+  console.error("Gemini proxy health failed: " + health.status + " " + await health.text());
+  process.exit(1);
 }
 const completion = await fetch(baseUrl + "/chat/completions", {
   method: "POST",
@@ -208,8 +174,6 @@ NODE
       exit 1
     fi
   fi
-elif [ "$HAS_PREAUTHORED_SOURCE" = "1" ]; then
-  echo "using pre-authored verified blog source"
 else
   use_template_generation
   echo "template generation mode; skipping Gemini proxy probe"
