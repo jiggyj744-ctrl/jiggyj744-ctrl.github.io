@@ -1,0 +1,50 @@
+name: Deploy Clean Static Pages
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Stage public static files only (exclude ops, README, scripts, tools)
+        run: |
+          mkdir -p _site
+          for item in \
+            index.html 404.html favicon.svg robots.txt sitemap.xml rss.xml feed.xml \
+            llms.txt llms-full.txt .nojekyll \
+            areas assets blog faq guide privacy services; do
+            if [ -e "$item" ]; then
+              cp -R "$item" _site/
+            fi
+          done
+          cp google*.html naver*.html _site/ 2>/dev/null || true
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
