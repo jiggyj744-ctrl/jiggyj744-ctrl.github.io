@@ -1,6 +1,14 @@
 {
   "runs": [
     {
+      "date": "2026-12-29T11:07:25.382Z",
+      "model": "proxy:deepseek-chat",
+      "count": 1,
+      "pages": [
+        "blog/share-sale-vs-share-loan-review"
+      ]
+    },
+    {
       "date": "2026-12-18T07:54:36.758Z",
       "model": "template-cost-safe",
       "count": 1,
@@ -470,14 +478,6 @@
       "count": 1,
       "pages": [
         "blog/daejeon-share-purchase-documents"
-      ]
-    },
-    {
-      "date": "2026-10-14T12:57:25.144Z",
-      "model": "template-cost-safe",
-      "count": 1,
-      "pages": [
-        "blog/daegu-share-purchase-documents"
       ]
     }
   ]

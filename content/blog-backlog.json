@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-23",
+  "updated": "2026-12-29",
   "posts": [
     {
       "keyword": "공유지분 매도",
@@ -225,6 +225,209 @@
       "url": "https://jiggyj744-ctrl.github.io/blog/partition-claim-share-sale-guide/",
       "description": "공유물분할청구 소송(민법 제268조)을 고민 중이거나 이미 소송을 진행 중일 때 소송 완주와 지분 매도의 장단점, 처분금지가처분 유무를 비교합니다.",
       "thumbnail": "/assets/blog/thumb-co-owner-issue.webp"
+    },
+    {
+      "keyword": "공유지분 매각 지분대출 비교",
+      "title": "공유지분 매각과 지분 담보대출 검토 전 등기부에서 확인할 5가지",
+      "category": "공유지분 매도",
+      "priority": 17,
+      "slug": "blog/share-sale-vs-share-loan-review",
+      "status": "published",
+      "thumbnail": "/assets/blog/thumb-share-sale.webp",
+      "description": "공유지분 매각과 지분 담보대출을 검토하기 전에 등기부 갑구·을구, 지분율, 공동담보, 압류 유무를 확인하는 실무 기준입니다.",
+      "lastPublished": "2026-12-29",
+      "publishedAt": "2026-12-29T11:07:25.374Z",
+      "url": "https://jiggyj744-ctrl.github.io/blog/share-sale-vs-share-loan-review/"
+    },
+    {
+      "keyword": "공유지분 대출 거절 매도 검토",
+      "title": "공유지분 대출 거절 후 매도 검토로 전환할 때 준비할 자료",
+      "category": "공유지분 매도",
+      "priority": 18,
+      "slug": "blog/minority-share-loan-rejection-checklist",
+      "status": "queued",
+      "thumbnail": "/assets/blog/thumb-share-sale.webp",
+      "description": "소수 공유지분 대출 검토가 어려운 상황에서 매도 검토를 접수할 때 주소·사건번호와 함께 확인하는 기본 자료를 정리했습니다."
+    },
+    {
+      "keyword": "근저당 아파트 공유지분 매도",
+      "title": "근저당이 설정된 아파트 공유지분 매도 가능성 1차 점검 기준",
+      "category": "공유지분 매도",
+      "priority": 19,
+      "slug": "blog/apartment-share-sale-mortgage-check",
+      "status": "queued",
+      "thumbnail": "/assets/blog/thumb-share-sale.webp",
+      "description": "아파트 공유지분에 근저당권이나 가압류가 잡혀 있을 때 채권최고액과 공동담보 관계를 등기부로 먼저 확인하는 흐름을 안내합니다."
+    },
+    {
+      "keyword": "이혼 공동명의 주택 지분 매도",
+      "title": "이혼 후 공동명의 주택 공유지분 정리 전 확인해야 할 등기 항목",
+      "category": "공유지분 매도",
+      "priority": 20,
+      "slug": "blog/divorce-co-owned-house-share-review",
+      "status": "queued",
+      "thumbnail": "/assets/blog/thumb-share-sale.webp",
+      "description": "이혼 이후 공동명의 주택의 지분 비율, 근저당 채무자 정보, 실제 점유 현황을 중심으로 1차 검토 자료를 점검하는 방법입니다."
+    },
+    {
+      "keyword": "압류 가압류 공유지분 매입 검토",
+      "title": "압류·가압류가 있는 공유지분도 매입 검토가 가능한지 확인하는 법",
+      "category": "공유지분 매도",
+      "priority": 21,
+      "slug": "blog/seizure-attached-share-sale-check",
+      "status": "queued",
+      "thumbnail": "/assets/blog/thumb-share-sale.webp",
+      "description": "압류·가압류 등기가 있는 공유지분의 청구 내역, 선순위 권리, 경매 개시 여부를 공적장부 기준으로 구분해 확인합니다."
+    },
+    {
+      "keyword": "상속지분 담보대출 매도 검토",
+      "title": "상속지분 담보대출이 막혔을 때 매도 검토에 필요한 공적장부 정리",
+      "category": "상속지분",
+      "priority": 22,
+      "slug": "blog/inherited-share-loan-vs-sale-check",
+      "status": "queued",
+      "thumbnail": "/assets/blog/thumb-inherited-share.webp",
+      "description": "상속받은 소수지분의 담보대출 진행이 어려울 때 매도 검토 접수를 위해 등기부와 가족 지분 현황을 정리하는 기준입니다."
+    },
+    {
+      "keyword": "상속등기 전 공유지분 상담",
+      "title": "상속등기 전 공유지분 상담 시 가족관계서류와 등기부 확인 순서",
+      "category": "상속지분",
+      "priority": 23,
+      "slug": "blog/unregistered-inherited-share-review",
+      "status": "queued",
+      "thumbnail": "/assets/blog/thumb-inherited-share.webp",
+      "description": "상속등기가 아직 끝나지 않은 상태에서 1차 상담을 시작할 때 주소 정보와 기본 상속 관계 자료로 확인하는 항목을 설명합니다."
+    },
+    {
+      "keyword": "다수 공유자 상속지분 확인",
+      "title": "공유자가 여러 명인 조상 상속지분, 지분율과 점유 현황 파악법",
+      "category": "상속지분",
+      "priority": 24,
+      "slug": "blog/distant-relative-inherited-share-check",
+      "status": "queued",
+      "thumbnail": "/assets/blog/thumb-inherited-share.webp",
+      "description": "오래된 상속으로 공유자가 다수인 부동산에서 등기부 지분 합계, 미확인 공유자 유무, 실제 점유 상태를 점검하는 순서입니다."
+    },
+    {
+      "keyword": "상속 토지 지분 보유 매도 검토",
+      "title": "사용하지 않는 상속 토지 지분 보유 시 매도 검토 전 확인할 항목",
+      "category": "상속지분",
+      "priority": 25,
+      "slug": "blog/inherited-land-tax-burden-share-review",
+      "status": "queued",
+      "thumbnail": "/assets/blog/thumb-inherited-share.webp",
+      "description": "관리나 활용이 없는 상속 토지 지분의 재산세 부과 현황, 도로 접면, 지목과 면적을 먼저 확인해 상담 자료를 준비하는 법입니다."
+    },
+    {
+      "keyword": "지분경매 개시결정문 자료 준비",
+      "title": "법원 지분경매 개시결정문을 받았을 때 먼저 정리할 5가지 자료",
+      "category": "지분경매 검토",
+      "priority": 26,
+      "slug": "blog/share-auction-first-notice-checklist",
+      "status": "queued",
+      "thumbnail": "/assets/blog/thumb-share-auction.webp",
+      "description": "법원 경매 개시결정 송달 후 사건번호만으로 1차 검토를 접수할 때 함께 확인하면 좋은 등기부·송달 서류 목록입니다."
+    },
+    {
+      "keyword": "지분경매 현황조사서 점유 확인",
+      "title": "지분경매 현황조사서에서 점유자와 임대차 항목을 확인하는 방법",
+      "category": "지분경매 검토",
+      "priority": 27,
+      "slug": "blog/share-auction-status-report-reading",
+      "status": "queued",
+      "thumbnail": "/assets/blog/thumb-share-auction.webp",
+      "description": "사건번호 기준 현황조사서에서 실제 점유자, 임대차 신고 내역, 현장 출입 여부 등 검토에 영향을 주는 항목을 읽는 기준입니다."
+    },
+    {
+      "keyword": "지분경매 감정평가서 지분 면적",
+      "title": "지분경매 감정평가서에서 지분 면적과 건물·토지 일치 여부 보는 법",
+      "category": "지분경매 검토",
+      "priority": 28,
+      "slug": "blog/share-auction-appraisal-check",
+      "status": "queued",
+      "thumbnail": "/assets/blog/thumb-share-auction.webp",
+      "description": "감정평가서에 기재된 대상 지분 면적, 도로 조건, 제시외 건물 및 토지·건물 소유 일치 여부를 점검하는 실무 포인트입니다."
+    },
+    {
+      "keyword": "농지 전답 공유지분 매도 검토",
+      "title": "농지·전답 공유지분 매도 검토 시 농지취득 조건과 현장 확인 사항",
+      "category": "토지지분",
+      "priority": 29,
+      "slug": "blog/farmland-share-sale-qualification-check",
+      "status": "queued",
+      "thumbnail": "/assets/blog/thumb-land-share.webp",
+      "description": "전·답·과수원 등 농지 공유지분의 토지이용계획, 경작 현황, 농취증 관련 보류 사유를 접수 전 확인하는 방법입니다."
+    },
+    {
+      "keyword": "기획부동산 쪼개기 토지 지분 보류",
+      "title": "기획부동산 쪼개기 토지 공유지분, 매입 보류 사유와 등기부 특징",
+      "category": "토지지분",
+      "priority": 30,
+      "slug": "blog/planned-development-land-share-hold",
+      "status": "queued",
+      "thumbnail": "/assets/blog/thumb-land-share.webp",
+      "description": "수십 명 이상이 잘게 나눠 보유한 쪼개기 임야·토지 지분의 등기부 특징과 매입 검토 시 보류로 분류되는 기준을 안내합니다."
+    },
+    {
+      "keyword": "시골 주택 대지 지분 불일치 검토",
+      "title": "시골 주택과 대지 지분이 서로 다를 때 검토 전에 챙길 공적서류",
+      "category": "토지지분",
+      "priority": 31,
+      "slug": "blog/rural-house-land-share-mismatch",
+      "status": "queued",
+      "thumbnail": "/assets/blog/thumb-land-share.webp",
+      "description": "건물과 토지의 소유자나 지분 비율이 다른 시골 주택에서 건축물대장, 토지대장, 등기부를 함께 대조해야 하는 이유입니다."
+    },
+    {
+      "keyword": "임차인 상가 공유지분 매도 검토",
+      "title": "임차인이 있는 상가 공유지분 매도 검토 시 임대차 현황 정리법",
+      "category": "상가지분",
+      "priority": 32,
+      "slug": "blog/commercial-building-share-lease-check",
+      "status": "queued",
+      "thumbnail": "/assets/blog/thumb-commercial-share.webp",
+      "description": "운영 중인 상가 공유지분에서 임대차 계약 기간, 월세 관리 주체, 공실 여부를 정리해 매입 가능성을 1차 확인하는 법입니다."
+    },
+    {
+      "keyword": "오피스텔 다세대 공유지분 매도",
+      "title": "오피스텔·다세대 공유지분 매도 접수 전 등기부와 관리 상태 확인",
+      "category": "상가지분",
+      "priority": 33,
+      "slug": "blog/officetel-villa-share-sale-review",
+      "status": "queued",
+      "thumbnail": "/assets/blog/thumb-commercial-share.webp",
+      "description": "오피스텔·다세대 건물 공유지분의 전유부·대지권 등기 여부, 관리비 체납 여부, 실제 거주·임대 상태를 확인하는 순서입니다."
+    },
+    {
+      "keyword": "공유자 거주 주택 지분 매도 검토",
+      "title": "다른 공유자가 실제 거주 중인 주택 지분 매도 검토 시 확인 항목",
+      "category": "공유자 문제",
+      "priority": 34,
+      "slug": "blog/co-owner-living-inside-share-review",
+      "status": "queued",
+      "thumbnail": "/assets/blog/thumb-co-owner-issue.webp",
+      "description": "다른 공유자가 주택을 단독 점유·거주하고 있는 상태에서 본인 지분 매도 검토 시 필요한 사실관계와 보류 기준을 설명합니다."
+    },
+    {
+      "keyword": "공유자 비협조 지분 매도 접수",
+      "title": "타 공유자가 매도에 협조하지 않을 때 본인 지분 검토 접수 자료",
+      "category": "공유자 문제",
+      "priority": 35,
+      "slug": "blog/co-owner-refuses-sale-documents",
+      "status": "queued",
+      "thumbnail": "/assets/blog/thumb-co-owner-issue.webp",
+      "description": "다른 공유자가 서류 협조나 응답을 미루는 상황에서 주소와 등기부만으로 1차 매입 가능성을 확인하는 접수 기준입니다."
+    },
+    {
+      "keyword": "해외 거주 공유자 지분 검토",
+      "title": "해외 거주 공유자가 포함된 부동산 지분, 1차 검토에 필요한 정보",
+      "category": "공유자 문제",
+      "priority": 36,
+      "slug": "blog/overseas-co-owner-share-review",
+      "status": "queued",
+      "thumbnail": "/assets/blog/thumb-co-owner-issue.webp",
+      "description": "공유자 중 해외 거주자가 포함된 부동산의 지분율, 점유 관리 현황, 국내 연락 가능 여부를 정리해 상담하는 흐름입니다."
     }
   ]
 }
